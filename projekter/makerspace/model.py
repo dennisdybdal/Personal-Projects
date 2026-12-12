@@ -159,13 +159,30 @@ for i, (px, py, sz) in enumerate([(-0.08, 2.56, 0.2), (-0.08, 3.26, 0.22)]):
     bpy.context.active_object.data.materials.append(M['pot'])
     bpy.ops.mesh.primitive_ico_sphere_add(radius=sz * 0.9, subdivisions=2, location=(px, py, sz * 0.8 + sz * 0.8))
     bpy.context.active_object.data.materials.append(M['green'])
-# 3 Ler- og malebord 90 x 150, drejet 90 grader (langside mod glasfacaden-dør-aksen)
-LX0, LX1, LY0, LY1 = 1.7, 2.6, 0.95, 2.45
-box('3 Lerbord plade', LX0, LX1, LY0, LY1, 0.72, 0.75, M['wood'])
-for xx in (LX0 + 0.05, LX1 - 0.05):
-    for yy in (LY0 + 0.05, LY1 - 0.05):
-        box('3 Ben', xx - 0.02, xx + 0.02, yy - 0.02, yy + 0.02, 0, 0.72, M['black'])
-box('3 Ler', 2.0, 2.3, 1.5, 1.75, 0.75, 0.85, M['clay'])
+# 3 Midterbord: den gamle Kallax 3x3 (114 x 114 x 35) savet over, to halvdele ryg mod ryg (114 x 70),
+#   bundplade 18 mm (5 cm inde), eksisterende hjul 8 cm, samleplade + bordplade i krydsfiner 134 x 90. Overflade ca. 72 cm.
+CX, CY = 2.15, 1.70
+WH, BP, KH, SP, TP = 0.08, 0.018, 0.57, 0.018, 0.02
+z0 = WH + BP
+for sx in (-1, 1):
+    for sy in (-1, 1):
+        bpy.ops.mesh.primitive_cylinder_add(radius=0.035, depth=0.05, location=(CX + sx * 0.27, CY + sy * 0.47, 0.035))
+        bpy.context.active_object.data.materials.append(M['black'])
+        box('3 Hjulbeslag', CX + sx * 0.27 - 0.03, CX + sx * 0.27 + 0.03, CY + sy * 0.47 - 0.03, CY + sy * 0.47 + 0.03, 0.06, WH, M['grey'])
+box('3 Bundplade', CX - 0.30, CX + 0.30, CY - 0.52, CY + 0.52, WH, z0, M['pine'])
+box('3 Kallax-halvdele', CX - 0.35, CX + 0.35, CY - 0.57, CY + 0.57, z0, z0 + KH, M['shelfw'])
+for side in (-1, 1):
+    xf = CX + side * 0.35
+    for k in range(3):
+        yc = CY - 0.38 + k * 0.38
+        box('3 Rum', xf - side * 0.001 - 0.004, xf - side * 0.001 + 0.004, yc - 0.165, yc + 0.165, z0 + 0.04, z0 + 0.37, M['grey'])
+        box('3 Lavt rum', xf - side * 0.001 - 0.004, xf - side * 0.001 + 0.004, yc - 0.165, yc + 0.165, z0 + 0.41, z0 + 0.54, M['grey'])
+box('3 Samleplade', CX - 0.35, CX + 0.35, CY - 0.57, CY + 0.57, z0 + KH, z0 + KH + SP, M['pine'])
+box('3 Bordplade krydsfiner', CX - 0.45, CX + 0.45, CY - 0.67, CY + 0.67, z0 + KH + SP, z0 + KH + SP + TP, M['pine'])
+for sy in (-1, 1):
+    yf = CY + sy * 0.57
+    box('3 SKÅDIS ende', CX - 0.28, CX + 0.28, yf - 0.005 if sy < 0 else yf, yf if sy < 0 else yf + 0.005, z0 + 0.0, z0 + 0.56, M['peg'])
+box('3 Ler', CX - 0.15, CX + 0.15, CY - 0.12, CY + 0.12, z0 + KH + SP + TP, z0 + KH + SP + TP + 0.1, M['clay'])
 # Kontorstol (2 stk.)
 def office_chair(name, x, y, facing):
     import math as _m
