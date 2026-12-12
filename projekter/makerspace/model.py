@@ -243,9 +243,7 @@ for side in (-1, 1):
         box('3 Lavt rum', xf - side * 0.001 - 0.004, xf - side * 0.001 + 0.004, yc - 0.165, yc + 0.165, z0 + 0.41, z0 + 0.54, M['box'])
 box('3 Samleplade', CX - 0.35, CX + 0.35, CY - 0.57, CY + 0.57, z0 + KH, z0 + KH + SP, M['pine'])
 box('3 Bordplade krydsfiner', CX - 0.45, CX + 0.45, CY - 0.67, CY + 0.67, z0 + KH + SP, z0 + KH + SP + TP, M['pine'])
-for sy in (-1, 1):
-    yf = CY + sy * 0.57
-    box('3 SKÅDIS ende', CX - 0.28, CX + 0.28, yf - 0.005 if sy < 0 else yf, yf if sy < 0 else yf + 0.005, z0 + 0.0, z0 + 0.56, M['peg'])
+# (SKÅDIS på bordets ender droppet 12. december - enderne males Brandon Beige som resten)
 # Gulvtæppe fra IKEA, 220 x 160, meget bleg lyserød (tæt på Peach Cooler 022), under midterbordet
 box('3 Gulvtæppe bleg lyserød', CX - 0.80, CX + 0.80, CY - 1.10, CY + 1.10, 0.0, 0.012, mat('Tæppe bleg lyserød', srgb('#F0DCCD'), 0.95))
 box('3 Ler', CX - 0.15, CX + 0.15, CY - 0.12, CY + 0.12, z0 + KH + SP + TP, z0 + KH + SP + TP + 0.1, M['clay'])

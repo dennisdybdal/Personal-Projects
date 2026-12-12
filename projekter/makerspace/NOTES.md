@@ -28,7 +28,7 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 ## Zoner (version 3, 12. december kl. 15.30)
 1. Langbord, væghængt fra okkervæggen til indhakket ved døren (ca. 335 cm), 61 cm dybt, dobbelt krydsfiner 2 x 18 mm på lægter i tre vægge (armeret beton) og to justerbare ben på forkanten (ca. 110 og 220 cm fra okkervæggen), så pladen ikke giver sig, når der lænes på den. 3D-printer og AMS lite står i hjørnet ved okkervæggen (ca. 80 cm). 3 SKÅDIS ved siden af printeren, mest med små SKÅDIS-hylder til at lægge blyanter og ting fra sig (ikke på bordet), og MOSSLANDA 115 + 55 cm over. Store tuspakker stilles stadig væk i kasser. Til tegning og perler.
 2. To små skyggeplanter i lysningen ved skovvinduet. Gulvet foran vinduet holdes frit.
-3. Midterbord på hjul til ler og maling: den gamle Kallax 3x3 (114 x 114 x 35) saves over i to halvdele, der stilles ryg mod ryg (114 x 70). Bundplade 18 mm 5 cm inde, de eksisterende hjul (8 cm), samleplade 70 x 114 og bordplade 134 x 90 i krydsfiner (10 cm overhæng). Overflade ca. 71-73 cm. De savede kanter vender op under bordpladen og forstærkes med lister. SKÅDIS 56 x 56 i hver ende. Rester af krydsfiner bliver til lerplader. Indkøb: se indkobsliste.md.
+3. Midterbord på hjul til ler og maling: den gamle Kallax 3x3 (114 x 114 x 35) saves over i to halvdele, der stilles ryg mod ryg (114 x 70). Bundplade 18 mm 5 cm inde, de eksisterende hjul (8 cm), samleplade 70 x 114 og bordplade 134 x 90 i krydsfiner (10 cm overhæng). Overflade ca. 71-73 cm. De savede kanter vender op under bordpladen og forstærkes med lister. Ingen SKÅDIS på enderne (droppet 12. december). Rester af krydsfiner bliver til lerplader. Indkøb: se indkobsliste.md.
 4. 3D-printer + AMS lite på langbordet i hjørnet ved skovvinduet, ved stikkontakten 47 cm fra hjørnet. Hvis den ryster: tung flise + gummimåtte under.
 5. Syplads på okkervæggen mellem skabet og skovvinduet: genbrugt skrivebord i massiv eg 186 x 62,5 på skrå metalbukke (omvendt V), som sprøjtemales i rummets farve. Ved stikkontakten (150 fra skabet). Kan saves kortere. Over bordet: BERGSHULT 120 cm (hvid) øverst og 2 x MOSSLANDA 115 cm (hvid) under.
 6. Kommodevæggen (IKEA EKENABBEN asp/hvid, som på foto 12/12): høj 70 x 35 x 153, lav 70 x 35 x 85 med hulplade over, høj 70 x 35 x 153. RÅSKOG-rullevognen står ved sybordet.
@@ -40,6 +40,7 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Lys: de to SINNERLIG-pendler (bambus) flyttes ind over midterbordet, ca. 65 cm over bordfladen. Pærerne er dekorative med synlig glødetråd - de skal beholdes.
 
 ## Beslutninger
+- SKÅDIS: 4 plader (3 over langbordet, 1 over den lave reol). Tilbehøret 3D-printes selv (PETG til tunge ting).
 - Kommoden og Kallax skal ud (Kallax passer ikke til stilen og fylder for meget). Stigereolerne og den gule rullevogn bliver.
 - Langbordet flyttet fra okkervæggen til sengevæggen. Pladen er 60 cm dyb.
 - Midterbordet holdes 90 cm dybt. 110 cm fra sybord til midterbord er nok: stolen står delvis under sybordet og kan dreje.
@@ -51,7 +52,7 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 - **Rich Coral 028** (Bos "coral", LRV ca. 24 - mørk): hele sengevæggen bag langbordet + 170 cm ind på okkervæggen fra hjørnet (slutter ved skovvinduets fjerne kant). Accent: sybordets bukke.
 - **Mørk terracotta-streg** 3-4 cm, lodret, som overgang på okkervæggen.
 - **Hazy Skies OC-48** (lys, varm grågrøn-beige): resten af okkervæggen efter stregen.
-- **Brandon Beige 977** (dæmpet greige): Kallax-midterbordet, med krydsfinerplade ovenpå.
+- **Brandon Beige 977** (dæmpet greige): Kallax-midterbordet, med krydsfinerplade ovenpå. Ingen SKÅDIS på enderne (droppet 12. december), så enderne males også.
 - Det lille indhak ved døren (64 cm, for enden af langbordet) males også coral.
 - Gulvtæppe (har i forvejen, IKEA): 220 x 160, meget bleg lyserød - tæt på Benjamin Moore Peach Cooler 022 (LRV 77). Ligger under midterbordet og binder coral og de lyse farver sammen.
 - Hvidt: glasvæggen, kommodevæggen, loftet, reolerne.
@@ -83,4 +84,5 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 - Langbordets længde: hvor lang er pladen? Modellen bruger ca. 268 cm.
 - Printeren (Bambu A1) ryster sit bord. Derfor står den på sit eget bord og ikke på langbordet.
 - Lagerplads uden Kallax: skab, to reoler, hyldesystem og hulplader. Er det nok?
+
 
