@@ -95,6 +95,6 @@ Reolerne er IKEA EKENABBEN (asp/hvid, 70 x 34 x 154 og 70 x 34 x 86). Serien har
 ## Kasser (forslag - ikke besluttet, mål efter før køb)
 Én serie gennemsigtige kasser overalt: IKEA SAMLA (klar plast, låg købes separat, kan stables).
 - EKENABBEN, 10 rum (61,5 x 35 x max 31,5): 2 x SAMLA 22 L (39 x 28 x 28) pr. rum, drejet med den lange side indad - 56 cm bred, stikker ca. 4 cm frem. Eller 4 x SAMLA 11 L (39 x 28 x 14) til småting som perler. Ca. 20 kasser.
-- Kallax, 6 hele rum: 1 x SAMLA 22 L drejet (28 bred, 39 dyb, 28 høj). Mål rummets dybde - Kallax er 39 dyb udvendigt.
-- Kallax, 6 halve rum: SAMLA 11 L (14 høj) - mål højden, når bordet er samlet.
+- Kallax, 6 hele rum: 1 x SAMLA 22 L drejet (28 bred, 39 dyb, 28 høj). Rummet er 34,5 dybt (målt), så kassen stikker ca. 4,5 cm frem - stadig inde under bordpladens udhæng på 10 cm.
+- Kallax, 6 halve rum: 1 x SAMLA 11 L (39 x 28 x 14) drejet. Rummene bliver 17 høje (målt), så der er plads med låg.
 - Skabet bag skydelågerne (46 x ca. 55): SAMLA passer dårligt i dybden. KUGGIS 37 x 54 x 21 udnytter dybden, men findes ikke helt klar (hvid, grå eller transparent sort). Til ting, der sjældent bruges, er det fint.
