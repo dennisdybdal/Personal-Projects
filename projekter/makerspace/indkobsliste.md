@@ -13,7 +13,7 @@ Sidst opdateret 12. december 2026. Sæt kryds, når noget er købt.
 
 Genbruges: Kallax 3x3 (114 x 114 x 35) og de fire hjul (8 cm, tjek at to har bremse).
 
-### Maling af Kallax
+### Maling af Kallax (malerbutikken i Ebeltoft kan rådgive om grunder)
 Kallax er spånplade med glat folie, så almindelig maling skaller af uden forarbejde.
 - [ ] Slibesvamp, korn 120-180 - mat folien let op
 - [ ] Affedtning (fx grundrens)
@@ -86,7 +86,15 @@ Reolerne er IKEA EKENABBEN (asp/hvid, 70 x 34 x 154 og 70 x 34 x 86). Serien har
 - [ ] Trælim (samme flaske som til midterbordet) og skruer 4 x 30 mm til at samle de to lag
 
 ## Resten af rummet (afklares senere)
-- [ ] Vægmaling til okker- og sengevæggen: ca. 16 m² (okkervæg ca. 10 m² minus vinduesfeltet, sengevæg ca. 8 m²), to lag = ca. 32 m². Med ca. 8-10 m² pr. liter giver det ca. 4 liter. Køb den spand, der rammer lige over. Glans 5 eller 10, så den kan vaskes. Farven er ikke valgt - vælges sammen med benfarven og gardinet. Butik: Flügger Farver eller jem & fix.
+- [ ] Vægmaling til okker- og sengevæggen: ca. 16 m² (okkervæg ca. 10 m² minus vinduesfeltet, sengevæg ca. 8 m²), to lag = ca. 32 m². Med ca. 8-10 m² pr. liter giver det ca. 4 liter. Køb den spand, der rammer lige over. Glans 5 eller 10, så den kan vaskes. Farven er ikke valgt - vælges sammen med benfarven og gardinet. Butik: malerbutikken i Ebeltoft (ikke Flügger) eller jem & fix.
 - [ ] Hvis skovvinduet først kommer om et halvt til et helt år: mal okkervæggen nu, og regn med at pletmale rundt om vinduet bagefter. Gem en rest af malingen.
 - [ ] Lav plantebænk foran det faste glasparti.
 - [ ] Forlængerledninger med jord til printer og symaskine - jem & fix (elartikler).
+
+
+## Kasser (forslag - ikke besluttet, mål efter før køb)
+Én serie gennemsigtige kasser overalt: IKEA SAMLA (klar plast, låg købes separat, kan stables).
+- EKENABBEN, 10 rum (61,5 x 35 x max 31,5): 2 x SAMLA 22 L (39 x 28 x 28) pr. rum, drejet med den lange side indad - 56 cm bred, stikker ca. 4 cm frem. Eller 4 x SAMLA 11 L (39 x 28 x 14) til småting som perler. Ca. 20 kasser.
+- Kallax, 6 hele rum: 1 x SAMLA 22 L drejet (28 bred, 39 dyb, 28 høj). Mål rummets dybde - Kallax er 39 dyb udvendigt.
+- Kallax, 6 halve rum: SAMLA 11 L (14 høj) - mål højden, når bordet er samlet.
+- Skabet bag skydelågerne (46 x ca. 55): SAMLA passer dårligt i dybden. KUGGIS 37 x 54 x 21 udnytter dybden, men findes ikke helt klar (hvid, grå eller transparent sort). Til ting, der sjældent bruges, er det fint.
