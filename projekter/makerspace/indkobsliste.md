@@ -65,6 +65,7 @@ Reolerne er IKEA EKENABBEN (asp/hvid, 70 x 34 x 154 og 70 x 34 x 86). Serien har
 
 ## Lamper (de to SINNERLIG flyttes ind over midterbordet)
 - [ ] 2 loftkroge + betondybler til de nye ophængspunkter - jem & fix
+- [ ] 2 stærkere LED-pærer, E27, 1500-2000 lumen, Ra 90 eller mere, dæmpbare eller smartpære der kan skifte mellem varmt lys og ca. 4000 K. Vælg en med synlig glødetråd, så de stadig er pæne at kigge ind i - jem & fix eller IKEA
 - [ ] Bor til beton (hvis du ikke har)
 
 ## Langbordet (væghængt, ca. 335 cm, 61 cm dybt, dobbelt 18 mm)
