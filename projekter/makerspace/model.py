@@ -90,10 +90,41 @@ TW = 0.35           # vægtykkelse ved skovvinduet (antaget)
 # Farver (12. december): coral på hele sengevæggen og 170 cm ind på okkervæggen (til skovvinduets fjerne kant),
 # en 4 cm mørk terracotta-streg som overgang, derefter Hazy Skies resten af okkervæggen.
 STRIPE = 0.04
-box('Okkervæg A beige', -TW, 0, -0.07, 2.41 - STRIPE, 0, H, M['beige'])
-box('Okkervæg kontraststreg', -TW, 0, 2.41 - STRIPE, 2.41, 0, H, M['coral_dark'])
-box('Okkervæg B coral', -TW, 0, 3.41, 4.11, 0, H, M['coral'])
-box('Over skovvindue coral', -TW, 0, 2.41, 3.41, TOP, H, M['coral'])
+# To varianter (BO_FARVE=nische eller trekant):
+#  nische:  coral 70 cm ind på okkervæggen (til skovvinduets nære kant) + 70 cm bånd på loftet langs langbordet
+#  trekant: coral 170 cm ind (til vinduets fjerne kant) + trekant på loftet fra den kant til hjørnet ved døren
+import os
+VARIANT = os.environ.get('BO_FARVE', 'nische')
+if VARIANT == 'trekant':
+    box('Okkervæg A beige', -TW, 0, -0.07, 2.41 - STRIPE, 0, H, M['beige'])
+    box('Okkervæg kontraststreg', -TW, 0, 2.41 - STRIPE, 2.41, 0, H, M['coral_dark'])
+    box('Okkervæg B coral', -TW, 0, 3.41, 4.11, 0, H, M['coral'])
+    box('Over skovvindue coral', -TW, 0, 2.41, 3.41, TOP, H, M['coral'])
+else:
+    box('Okkervæg A beige', -TW, 0, -0.07, 2.41, 0, H, M['beige'])
+    box('Over skovvindue beige', -TW, 0, 2.41, 3.41, TOP, H, M['beige'])
+    box('Okkervæg kontraststreg', -TW, 0, 3.41, 3.41 + STRIPE, 0, H, M['coral_dark'])
+    box('Okkervæg B coral', -TW, 0, 3.41 + STRIPE, 4.11, 0, H, M['coral'])
+
+def loftfelt(name, pts, m):
+    me = bpy.data.meshes.new(name)
+    n = len(pts)
+    verts = [(x, y, H - 0.012) for x, y in pts] + [(x, y, H - 0.002) for x, y in pts]
+    faces = [list(range(n))[::-1], list(range(n, 2 * n))] + [[i, (i + 1) % n, n + (i + 1) % n, n + i] for i in range(n)]
+    me.from_pydata(verts, [], faces); me.validate(); me.update()
+    o = bpy.data.objects.new(name, me); bpy.context.scene.collection.objects.link(o)
+    me.materials.append(m)
+    return o
+def lysloft(m, col, strength):
+    nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    b.inputs["Emission Color"].default_value = (*col, 1); b.inputs["Emission Strength"].default_value = strength
+M['loft'] = mat('Loft hvid', srgb('#F1EEE8')); lysloft(M['loft'], srgb('#F1EEE8'), 0.55)
+M['coral_loft'] = mat('Loft coral', srgb('#C2715A')); lysloft(M['coral_loft'], srgb('#C2715A'), 0.45)
+loftfelt('Loft hvid', [(-0.4, -0.2), (-0.4, 4.25), (4.2, 4.25), (4.2, -0.2)], M['loft']).location.z = 0.012
+if VARIANT == 'trekant':
+    loftfelt('Loft coral trekant', [(0, 2.41), (0, 4.11), (3.35, 4.11)], M['coral_loft'])
+else:
+    loftfelt('Loft coral bånd', [(0, 3.41), (0, 4.11), (3.35, 4.11), (3.35, 3.41)], M['coral_loft'])
 box('Skovvindue glas', -0.21, -0.19, 2.45, 3.37, 0.04, TOP - 0.04, M['glass'])
 M['dark'] = mat('Mørk vinduesramme', srgb('#2B2D2F'), 0.4)
 for n, (a, b_, c, d) in {'karm v': (2.41, 2.47, 0, TOP), 'karm h': (3.35, 3.41, 0, TOP), 'karm top': (2.41, 3.41, TOP - 0.06, TOP), 'karm bund': (2.41, 3.41, 0, 0.06), 'tværpost': (2.41, 3.41, 1.0, 1.06)}.items():
@@ -206,8 +237,8 @@ for side in (-1, 1):
     xf = CX + side * 0.35
     for k in range(3):
         yc = CY - 0.38 + k * 0.38
-        box('3 Rum', xf - side * 0.001 - 0.004, xf - side * 0.001 + 0.004, yc - 0.165, yc + 0.165, z0 + 0.04, z0 + 0.37, M['grey'])
-        box('3 Lavt rum', xf - side * 0.001 - 0.004, xf - side * 0.001 + 0.004, yc - 0.165, yc + 0.165, z0 + 0.41, z0 + 0.54, M['grey'])
+        box('3 Rum', xf - side * 0.001 - 0.004, xf - side * 0.001 + 0.004, yc - 0.165, yc + 0.165, z0 + 0.04, z0 + 0.37, M['box'])
+        box('3 Lavt rum', xf - side * 0.001 - 0.004, xf - side * 0.001 + 0.004, yc - 0.165, yc + 0.165, z0 + 0.41, z0 + 0.54, M['box'])
 box('3 Samleplade', CX - 0.35, CX + 0.35, CY - 0.57, CY + 0.57, z0 + KH, z0 + KH + SP, M['pine'])
 box('3 Bordplade krydsfiner', CX - 0.45, CX + 0.45, CY - 0.67, CY + 0.67, z0 + KH + SP, z0 + KH + SP + TP, M['pine'])
 for sy in (-1, 1):
@@ -342,10 +373,17 @@ top = cam('Kamera ovenfra', (-2.0, 2.05, 9.0), (-2.0, 2.0501, 0), ortho=4.8)
 top.rotation_euler = (0, 0, math.pi)
 persp = cam('Kamera fra døren', (-3.05, 3.5, 1.6), (-1.2, 0.5, 0.9), lens=16)
 persp2 = cam('Kamera mod skovvindue', (-3.6, 0.5, 1.6), (-0.3, 3.0, 0.9), lens=16)
+persp3 = cam('Kamera mod langbordet', (-2.9, 0.4, 1.45), (-0.9, 3.9, 2.05), lens=15)
 
 bpy.ops.wm.save_as_mainfile(filepath=f"{OUT}/model.blend")
-for c, fn in [(top, 'ovenfra'), (persp, 'fra-doeren'), (persp2, 'mod-skovvindue')]:
+VIEWS = [(top, 'ovenfra'), (persp, 'fra-doeren'), (persp2, 'mod-skovvindue'), (persp3, 'mod-langbordet')]
+if os.environ.get('BO_ONLY'): VIEWS = [v for v in VIEWS if v[1] in os.environ['BO_ONLY'].split(',')]
+for c, fn in VIEWS:
     sc.camera = c
+    for o in bpy.data.objects:   # loftsmaling skjules set ovenfra, så man kan se langbordet
+        if o.name.startswith('Loft'):
+            o.hide_render = (c is top)
+            o.visible_shadow = False; o.visible_diffuse = False; o.visible_glossy = False
     sc.render.resolution_x, sc.render.resolution_y = (1100, 1100) if c is top else (1400, 1000)
     sc.render.filepath = f"{OUT}/billeder/{fn}.png"
     bpy.ops.render.render(write_still=True)

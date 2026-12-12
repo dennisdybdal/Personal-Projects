@@ -53,7 +53,10 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 - **Hazy Skies OC-48** (lys, varm grågrøn-beige): resten af okkervæggen efter stregen.
 - **Brandon Beige 977** (dæmpet greige): Kallax-midterbordet, med krydsfinerplade ovenpå.
 - Hvidt: glasvæggen, kommodevæggen, loftet, reolerne.
-- Idé under overvejelse: dele af loftet i coral.
+- Loftet - to varianter i modellen (BO_FARVE=nische eller trekant), ikke besluttet:
+  - **Nische:** coral stopper 70 cm inde på okkervæggen (ved skovvinduets nære kant, med den mørke streg der) + et 70 cm coral-bånd på loftet langs langbordet. Roligere, en lukket farvezone om langbordet.
+  - **Trekant:** coral 170 cm ind på okkervæggen + en trekant på loftet fra den kant til hjørnet ved døren. Mere kreativ og mere bombastisk.
+  - Billeder: billeder/varianter/loft-nische.png og loft-trekant.png.
 - Malerbutikken i Ebeltoft kan blande tilsvarende nuancer, hvis de ikke fører Benjamin Moore.
 
 ## Åbne spørgsmål
