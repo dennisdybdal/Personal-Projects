@@ -6,6 +6,9 @@ Sidst opdateret 12. december 2026. Sæt kryds, når noget er købt.
 - jem & fix har ikke fagpersonale i butikkerne, og det er ikke bekræftet, at de skærer plader til. Ring og spørg, eller sav selv.
 - Varer købt i butikken kan ikke leveres hjem, men man kan låne en trailer gratis via Freetrailer. En hel plade på 122 x 244 kan ikke være i en almindelig bil.
 
+## Husk (skal ikke købes)
+- [ ] Hent 6-8 papkasser fra lageret - til at pakke Bos ting ned.
+
 ## Midterbordet (Kallax 3x3 savet over, på hjul)
 
 Genbruges: Kallax 3x3 (114 x 114 x 35) og de fire hjul (8 cm, tjek at to har bremse).
