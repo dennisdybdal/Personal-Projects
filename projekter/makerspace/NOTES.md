@@ -34,6 +34,7 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 ## Beslutninger
 - Kommoden og Kallax skal ud (Kallax passer ikke til stilen og fylder for meget). Stigereolerne og den gule rullevogn bliver.
 - Langbordet flyttet fra okkervæggen til sengevæggen. Pladen er 60 cm dyb.
+- Midterbordet holdes 90 cm dybt. 110 cm fra sybord til midterbord er nok: stolen står delvis under sybordet og kan dreje.
 - Symaskinen får sin egen plads på okkervæggen (bord 120 x 60 + hyldesystem). Stigereolerne er erstattet af de målte reoler på kommodevæggen.
 - Vægfarven skal have lidt varme. Varm grågrøn på okker- og sengevæg er et forslag.
 
@@ -44,4 +45,3 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Langbordets længde: hvor lang er pladen? Modellen bruger ca. 268 cm.
 - Printeren (Bambu A1) ryster sit bord. Derfor står den på sit eget bord og ikke på langbordet.
 - Lagerplads uden Kallax: skab, to reoler, hyldesystem og hulplader. Er det nok?
-- Afstand fra sy-stolen til midterbordet er kun ca. 50 cm. Et mindre bord på hjul løser det.
