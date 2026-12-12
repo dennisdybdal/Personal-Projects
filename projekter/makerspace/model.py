@@ -376,9 +376,20 @@ top.rotation_euler = (0, 0, math.pi)
 persp = cam('Kamera fra døren', (-3.05, 3.5, 1.6), (-1.2, 0.5, 0.9), lens=16)
 persp2 = cam('Kamera mod skovvindue', (-3.6, 0.5, 1.6), (-0.3, 3.0, 0.9), lens=16)
 persp3 = cam('Kamera mod langbordet', (-2.9, 0.4, 1.45), (-0.9, 3.9, 2.05), lens=15)
+# Vægopstalter: ortografisk set lige på hver væg; clip_start skærer alt væk, der står mere end ca. 0,9 m fra væggen
+def vaeg(name, loc, target, dist):
+    c = cam(name, loc, target, ortho=4.5)
+    c.data.clip_start = dist - 0.95; c.data.clip_end = dist + 0.5
+    return c
+v_okker = vaeg('Væg okkervæg', (-3.95, 2.02, 1.22), (0.0, 2.02, 1.22), 3.95)
+v_seng = vaeg('Væg sengevæg', (-1.95, 0.05, 1.22), (-1.95, 4.11, 1.22), 4.06)
+v_glas = vaeg('Væg glasvæg', (-1.95, 4.05, 1.22), (-1.95, 0.0, 1.22), 4.05)
+v_kommode = vaeg('Væg kommodevæg', (-0.05, 1.9, 1.22), (-4.06, 1.9, 1.22), 4.01)
 
 bpy.ops.wm.save_as_mainfile(filepath=f"{OUT}/model.blend")
-VIEWS = [(top, 'ovenfra'), (persp, 'fra-doeren'), (persp2, 'mod-skovvindue'), (persp3, 'mod-langbordet')]
+VIEWS = [(top, 'ovenfra'), (persp, 'fra-doeren'), (persp2, 'mod-skovvindue'), (persp3, 'mod-langbordet'),
+         (v_okker, 'vaeg-okkervaeg'), (v_seng, 'vaeg-sengevaeg'), (v_glas, 'vaeg-glasvaeg'), (v_kommode, 'vaeg-kommodevaeg')]
+WALLS = {v_okker, v_seng, v_glas, v_kommode}
 if os.environ.get('BO_ONLY'): VIEWS = [v for v in VIEWS if v[1] in os.environ['BO_ONLY'].split(',')]
 for c, fn in VIEWS:
     sc.camera = c
@@ -386,7 +397,7 @@ for c, fn in VIEWS:
         if o.name.startswith('Loft'):
             o.hide_render = (c is top)
             o.visible_shadow = False; o.visible_diffuse = False; o.visible_glossy = False
-    sc.render.resolution_x, sc.render.resolution_y = (1100, 1100) if c is top else (1400, 1000)
+    sc.render.resolution_x, sc.render.resolution_y = (1100, 1100) if c is top else ((1400, 780) if c in WALLS else (1400, 1000))
     sc.render.filepath = f"{OUT}/billeder/{fn}.png"
     bpy.ops.render.render(write_still=True)
     print('rendered', fn)
