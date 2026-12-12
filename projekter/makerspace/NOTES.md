@@ -22,7 +22,7 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Stikkontakter: to på sengevæggen (47 fra hjørnet ved okkervæggen og 22 fra enden ved døren), én på okkervæggen 150 fra skabet.
 - Gulv: lyst gråligt egetræslaminat, brede planker med knaster. Gulvvarme, ingen radiator. Der må ikke bores i gulvet - reoler skal have ben.
 - Vægge: hvide med struktur.
-- Sybordet (foto 12. december): egetræsplade på to mørkegrå IKEA-bukke i A-form med lav tværstang. Kontorstolen er en ældre IKEA-kontorstol (varenr. 900.225.97, fra 1999) med sort net og armlæn.
+- Sybordet (foto 12. december): egetræsplade på to mørkegrå IKEA-bukke i A-form med lav tværstang. Kontorstolen er en ældre IKEA-kontorstol, som Dennis kalder Luppio (varenr. 900.225.97, fra 1999), med sort net og armlæn.
 - EKENABBEN-reolerne er en åben ramme af tynde træstolper, der går hele vejen op og bærer hvide hylder - ingen massive sider eller bagplade.
 
 ## Zoner (version 3, 12. december kl. 15.30)
