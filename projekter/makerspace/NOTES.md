@@ -11,6 +11,7 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Lofthøjde ca. 243,5 (karmens overkant 214 + 29,5). Første måling sagde 245.
 - Glasfacade: hvid karm, grå greb. Overkant 214 over gulv. Fast overlys ca. 61 øverst over både dør og fast felt; dørpartiet under ca. 150.
 - Glasvæg: skab 185 (lågerne 7 cm bag glaslinjen), pille 40 bred (22 frem på glassiden, 29 på skabssiden), glasparti 163 (altandør 101 + fast felt 62), hjørnekant 18 x 22.
+- Skabet bag skydelågerne: rummet er 60 dybt. Derinde står tre høje skabe, hver 50 bred udvendigt (ca. 47 indvendigt), 57 dyb og 195 høj - i alt ca. 150 af skabets 185.
 - Dybde fra glas til sengevæg 411 (fra skabslåger ca. 418-420).
 - Okkervæg 420 (fra skabslåger). Sengevæg 339.
 - Kommodevæg 254 (fra hjørnekant til dørkarm).
