@@ -61,6 +61,17 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
   - Billeder: billeder/varianter/loft-nische.png og loft-trekant.png.
 - Malerbutikken i Ebeltoft kan blande tilsvarende nuancer, hvis de ikke fører Benjamin Moore.
 
+## Lys (12. december - uden elektriker, alt med stik)
+- Grundlys: LED-lister (varm hvid, Ra 90+) oven på de to høje EKENABBEN, BERGSHULT og MOSSLANDA over langbordet, der lyser op mod det hvide loft. Ca. 5 m, ca. 1.000 lm/m.
+- Pendler: de to SINNERLIG over midterbordet med stærke pærer (1.500-2.000 lm, synlig glødetråd).
+- Arbejdslys: LED-liste (4000 K) under nederste MOSSLANDA over sybordet + 2 TERTIAL ved langbordet.
+- Styring: smarte stik, så "arbejdslys" og "hyggelys" kan tændes med ét tryk.
+- Strøm: Dennis monterer selv stikdåser/forlængerledninger under bordene. Ikke flere forlængerledninger efter hinanden.
+- Elektriker fravalgt (pris). Skinne fra loftudtaget er stadig muligheden, hvis lyset ikke er nok.
+
+## Planter
+- IKEA SATSUMAS plantestativ (bambus/hvid, 78 cm) foran det faste glasparti i stedet for en selvbygget plantebænk. Bambus matcher SINNERLIG.
+
 ## Åbne spørgsmål
 - Kallax (midterbordet) skal males. Farve vælges sammen med væggene, benene og gardinet.
 - Udstillingsvæg til Bos 3D-print (drager, inhalator, små figurer) - Bos ønske. Forslag: SKÅDIS med små hylder i feltet på okkervæggen, hvor skovvinduet skal skæres ud (der går 1/2-1 år), og den flyttes, når vinduet kommer. Placering ikke besluttet.

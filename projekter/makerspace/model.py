@@ -171,14 +171,16 @@ box('Sengevæg coral', -T, 3.45, 4.11, 4.21, 0, H, M['coral'])
 for n, x in {'seng 1': 0.47, 'seng 2': 3.35 - 0.22}.items():
     box('Stikkontakt ' + n, x - 0.04, x + 0.04, 4.1, 4.11, 0.26, 0.34, M['socket'])
 box('Stikkontakt okkervæg', 0, 0.01, -0.07 + 1.50 - 0.04, -0.07 + 1.50 + 0.04, 0.26, 0.34, M['socket'])
-# Planter der vil have meget lys: plantebænk foran det faste glasparti
-box('Plantebænk', 3.3, 3.86, 0.03, 0.27, 0.42, 0.45, M['pine'])
-for xx in (3.3, 3.82):
-    box('Plantebænk ben', xx, xx + 0.04, 0.05, 0.25, 0, 0.42, M['black'])
-for i, px in enumerate((3.4, 3.58, 3.76)):
-    bpy.ops.mesh.primitive_cylinder_add(radius=0.07, depth=0.12, location=(px, 0.15, 0.51))
+# Planter der vil have meget lys: IKEA SATSUMAS plantestativ (bambus/hvid, 78 cm, 3 plateauer à 19 cm) foran det faste glasparti
+for xx in (3.40, 3.76):
+    for yy in (0.08, 0.28):
+        box('SATSUMAS ben', xx - 0.012, xx + 0.012, yy - 0.012, yy + 0.012, 0, 0.78, M.setdefault('bambusben', mat('Bambus ben', srgb('#C9A46A'), 0.5)))
+for i, (px, pz) in enumerate(((3.48, 0.30), (3.68, 0.54), (3.50, 0.78))):
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.095, depth=0.015, location=(px, 0.18, pz))
+    bpy.context.active_object.data.materials.append(M['white'])
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.07, depth=0.12, location=(px, 0.18, pz + 0.07))
     bpy.context.active_object.data.materials.append(M['pot'])
-    bpy.ops.mesh.primitive_ico_sphere_add(radius=0.11, subdivisions=2, location=(px, 0.15, 0.66))
+    bpy.ops.mesh.primitive_ico_sphere_add(radius=0.11, subdivisions=2, location=(px, 0.18, pz + 0.22))
     bpy.context.active_object.data.materials.append(M['green'])
 M['white_shelf'] = mat('Hvid hylde (MOSSLANDA/BERGSHULT)', srgb('#F5F5F2'), 0.4)
 M['jar'] = mat('Glas', (0.9, 0.95, 1.0), glass=True)
@@ -343,16 +345,74 @@ for o in list(bpy.data.objects):
         o.matrix_world = Matrix.Identity(4)
         bm = bmesh.new(); bm.from_mesh(o.data)
         bmesh.ops.reverse_faces(bm, faces=bm.faces[:]); bm.to_mesh(o.data); bm.free()
+# Lys, der blev lavet før spejlingen (pendlerne), flyttes med over
+for o in list(bpy.data.objects):
+    if o.type == 'LIGHT' and o.location.x > 0:
+        o.location.x = -o.location.x
+
+# Belysning uden elektriker (12. december, variant B): alt med stik.
+#  Grundlys: LED-lister oven på de to høje EKENABBEN, BERGSHULT og MOSSLANDA over langbordet, der lyser op mod loftet.
+#  Arbejdslys: LED-liste under nederste MOSSLANDA over sybordet + 2 TERTIAL-klemlamper ved langbordet.
+#  (Koordinater herunder er efter spejlingen: x er negativ.)
+VARM = (1.0, 0.84, 0.68); NEUTRAL = (1.0, 0.93, 0.86)
+M['led'] = mat('LED-liste', srgb('#FFF4E0'))
+nt = M['led'].node_tree; bb = nt.nodes["Principled BSDF"]
+bb.inputs["Emission Color"].default_value = (1, 0.92, 0.8, 1); bb.inputs["Emission Strength"].default_value = 6
+def lys(name, loc, sx, sy, watt, col, op=True):
+    bpy.ops.object.light_add(type='AREA', location=loc)
+    L = bpy.context.active_object; L.name = name
+    L.data.shape = 'RECTANGLE'; L.data.size = sx; L.data.size_y = sy
+    L.data.energy = watt; L.data.color = col
+    if op: L.rotation_euler = (math.pi, 0, 0)
+    return L
+def liste(name, x0, x1, y0, y1, z):
+    bpy.ops.mesh.primitive_cube_add(size=1, location=((x0+x1)/2, (y0+y1)/2, z))
+    o = bpy.context.active_object; o.name = name; o.scale = (abs(x1-x0), abs(y1-y0), 0.01)
+    o.data.materials.append(M['led'])
+# op-lys oven på de høje reoler
+for i, yc in enumerate((0.67, 2.15)):
+    liste(f'LED-liste reol {i+1}', -3.98, -3.80, yc - 0.32, yc + 0.32, 1.545)
+    lys(f'Oplys reol {i+1}', (-3.89, yc, 1.56), 0.62, 0.18, 22, VARM)
+# op-lys på BERGSHULT over sybordet og MOSSLANDA over langbordet
+liste('LED-liste BERGSHULT', -0.17, -0.05, 1.02, 2.18, 1.875)
+lys('Oplys BERGSHULT', (-0.11, 1.6, 1.89), 1.15, 0.1, 30, VARM)
+liste('LED-liste MOSSLANDA 115', -2.08, -0.97, 4.03, 4.07, 1.72)
+lys('Oplys MOSSLANDA 115', (-1.52, 4.05, 1.735), 1.1, 0.06, 26, VARM)
+liste('LED-liste MOSSLANDA 55', -2.71, -2.20, 4.03, 4.07, 1.72)
+lys('Oplys MOSSLANDA 55', (-2.455, 4.05, 1.735), 0.5, 0.06, 13, VARM)
+# arbejdslys: under nederste MOSSLANDA over sybordet (peger ned)
+liste('LED-liste under MOSSLANDA sybord', -0.10, -0.03, 1.05, 2.15, 1.185)
+lys('Arbejdslys sybord', (-0.07, 1.6, 1.18), 1.1, 0.05, 28, NEUTRAL, op=False)
+# 2 TERTIAL klemlamper ved langbordet (hoved ca. 45 cm over bordet)
+for i, tx in enumerate((-1.25, -2.45)):
+    box(f'TERTIAL {i+1} arm', tx - 0.01, tx + 0.01, 4.05, 4.07, 0.75, 1.2, M['grey'])
+    box(f'TERTIAL {i+1} skærm', tx - 0.07, tx + 0.07, 3.82, 3.98, 1.14, 1.22, M['grey'])
+    bpy.ops.object.light_add(type='SPOT', location=(tx, 3.9, 1.13))
+    T = bpy.context.active_object; T.name = f'TERTIAL {i+1} lys'
+    T.data.energy = 30; T.data.color = NEUTRAL; T.data.spot_size = math.radians(80); T.data.spot_blend = 0.4
+
+AFTEN = os.environ.get('BO_AFTEN') == '1'
+# Pendlerne: skærmen gløder, og et spot under hver lyser ned på midterbordet (stærk pære, 1500-2000 lm)
+bn = M['bamboo'].node_tree.nodes["Principled BSDF"]
+bn.inputs["Emission Color"].default_value = (1.0, 0.75, 0.45, 1); bn.inputs["Emission Strength"].default_value = 0.35 if AFTEN else 0.0
+for o in list(bpy.data.objects):
+    if o.type == 'LIGHT' and o.data.type == 'POINT':
+        bpy.ops.object.light_add(type='SPOT', location=(o.location.x, o.location.y, o.location.z - 0.17))
+        S2 = bpy.context.active_object; S2.name = 'Pendel ned'
+        S2.data.energy = 60; S2.data.color = (1.0, 0.85, 0.65); S2.data.spot_size = math.radians(110); S2.data.spot_blend = 0.6
 # Lys og kamera
 world = bpy.data.worlds.new('World'); sc.world = world; world.use_nodes = True
 world.node_tree.nodes['Background'].inputs['Color'].default_value = (0.75, 0.82, 0.95, 1)
 world.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.9
 # Kompas (spejlvendt model): glasfacaden (-y) vender mod SØ, skovvinduet (+x) mod NØ.
 bpy.ops.object.light_add(type='SUN', location=(4, -4, 2))
-sun = bpy.context.active_object; sun.data.energy = 4.0; sun.data.angle = math.radians(2)
+sun = bpy.context.active_object; sun.data.energy = 0.0 if AFTEN else 4.0; sun.data.angle = math.radians(2)
 sun.rotation_euler = (Vector((-2.0, 2.0, 0.0)) - Vector((4, -4, 2.2))).to_track_quat('-Z', 'Y').to_euler()
 bpy.ops.object.light_add(type='AREA', location=(-2.0, 2.0, 2.4))
-a = bpy.context.active_object; a.data.energy = 250; a.data.size = 3
+a = bpy.context.active_object; a.data.energy = 0 if AFTEN else 250; a.data.size = 3
+if AFTEN:
+    world.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.03
+    world.node_tree.nodes['Background'].inputs['Color'].default_value = (0.1, 0.12, 0.2, 1)
 
 sc.render.engine = 'CYCLES'
 sc.cycles.device = 'CPU'
@@ -398,6 +458,6 @@ for c, fn in VIEWS:
             o.hide_render = (c is top)
             o.visible_shadow = False; o.visible_diffuse = False; o.visible_glossy = False
     sc.render.resolution_x, sc.render.resolution_y = (1100, 1100) if c is top else ((1400, 780) if c in WALLS else (1400, 1000))
-    sc.render.filepath = f"{OUT}/billeder/{fn}.png"
+    sc.render.filepath = f"{OUT}/billeder/{fn}{'-aften' if AFTEN else ''}.png"
     bpy.ops.render.render(write_still=True)
     print('rendered', fn)
