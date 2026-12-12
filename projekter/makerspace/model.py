@@ -82,15 +82,18 @@ add_bump(M['white']); add_bump(M['sage'])
 H = 2.435; T = 0.1   # loft 243,5 (karm-overkant 214 + 29,5)
 TOP = 2.14          # overkant af glasparti og nyt vindue
 # Gulv
-box('Gulv', -0.1, 4.2, -0.2, 4.25, -0.02, 0, M['floor'])
-# Okkervæg (ny farve grågrøn) med nyt skovvindue 70 cm fra sengevæg-hjørnet
-box('Okkervæg A', -T, 0, -0.07, 2.41, 0, H, M['sage'])
-box('Okkervæg B', -T, 0, 3.41, 4.11, 0, H, M['sage'])
-box('Over skovvindue', -T, 0, 2.41, 3.41, TOP, H, M['sage'])
-box('Skovvindue glas', -0.06, -0.04, 2.45, 3.37, 0.04, TOP - 0.04, M['glass'])
+box('Gulv', -0.4, 4.2, -0.2, 4.25, -0.02, 0, M['floor'])
+# Okkervæg (ydervæg) med nyt skovvindue 70 cm fra sengevæg-hjørnet.
+# Karmen sidder ca. 15 cm inde i væggen, så der er en lysning på 15 cm.
+TW = 0.35           # vægtykkelse ved skovvinduet (antaget)
+box('Okkervæg A', -TW, 0, -0.07, 2.41, 0, H, M['sage'])
+box('Okkervæg B', -TW, 0, 3.41, 4.11, 0, H, M['sage'])
+box('Over skovvindue', -TW, 0, 2.41, 3.41, TOP, H, M['sage'])
+box('Skovvindue glas', -0.21, -0.19, 2.45, 3.37, 0.04, TOP - 0.04, M['glass'])
 M['dark'] = mat('Mørk vinduesramme', srgb('#2B2D2F'), 0.4)
 for n, (a, b_, c, d) in {'karm v': (2.41, 2.47, 0, TOP), 'karm h': (3.35, 3.41, 0, TOP), 'karm top': (2.41, 3.41, TOP - 0.06, TOP), 'karm bund': (2.41, 3.41, 0, 0.06), 'tværpost': (2.41, 3.41, 1.0, 1.06)}.items():
-    box('Skovvindue ' + n, -0.08, 0.0, a, b_, c, d, M['dark'])
+    box('Skovvindue ' + n, -0.23, -0.15, a, b_, c, d, M['dark'])
+box('Lysning gulv', -0.15, 0, 2.41, 3.41, -0.02, 0.0, M['white'])
 # Skab med skydedøre (7 cm bag glaslinjen)
 box('Skabslåger', 0, 1.85, -0.09, -0.07, 0, H, M['door'])
 box('Skab bagvæg', -0.1, 1.85, -0.7, -0.6, 0, H, M['white'])
@@ -140,65 +143,63 @@ for i, px in enumerate((3.4, 3.58, 3.76)):
     bpy.context.active_object.data.materials.append(M['pot'])
     bpy.ops.mesh.primitive_ico_sphere_add(radius=0.11, subdivisions=2, location=(px, 0.15, 0.66))
     bpy.context.active_object.data.materials.append(M['green'])
-# 1 Arbejdsbord 200 x 70 + hulplader
-box('1 Arbejdsbord plade', 0, 0.7, 0.15, 2.15, 0.72, 0.75, M['wood'])
-for yy in (0.18, 1.15, 2.12):
-    box('1 Bordben', 0.6, 0.64, yy - 0.02, yy + 0.02, 0, 0.72, M['black'])
-for i, (a, b_) in enumerate([(0.25, 0.81), (0.86, 1.42), (1.47, 2.03)]):
-    box(f'1 Hulplade {i+1}', 0, 0.015, a, b_, 1.0, 1.56, M['peg'])
+# 1 Langbord 60 cm dybt langs sengevæggen med hulplader over (fra kl. 14:56)
+box('1 Langbord plade', 0.65, 3.33, 3.51, 4.11, 0.72, 0.75, M['wood'])
+for xx in (0.68, 1.99, 3.3):
+    box('1 Bordben', xx - 0.02, xx + 0.02, 3.55, 3.59, 0, 0.72, M['black'])
+for i, (a, b_) in enumerate([(0.75, 1.31), (1.36, 1.92), (1.97, 2.53)]):
+    box(f'1 Hulplade {i+1}', a, b_, 4.095, 4.11, 1.0, 1.56, M['peg'])
     for k in range(3):
-        box(f'1 Kurv {i}-{k}', 0.015, 0.1, a + 0.08 + k * 0.17, a + 0.2 + k * 0.17, 1.15 + (k % 2) * 0.2, 1.25 + (k % 2) * 0.2, M['wood'])
-box('1 Hylde over hulplader', 0, 0.25, 0.25, 2.03, 1.75, 1.77, M['wood'])
-# 2 Planter ved skovvinduet + lænestol
-for i, (px, py, s) in enumerate([(0.3, 2.6, 0.32), (0.25, 3.25, 0.4), (0.7, 3.5, 0.25)]):
-    bpy.ops.mesh.primitive_cylinder_add(radius=s * 0.45, depth=s * 0.8, location=(px, py, s * 0.4))
-    bpy.context.active_object.data.materials.append(M['pot']); bpy.context.active_object.name = f'2 Krukke {i+1}'
-    bpy.ops.mesh.primitive_ico_sphere_add(radius=s * 1.1, subdivisions=2, location=(px, py, s * 0.8 + s * 1.0))
-    bpy.context.active_object.data.materials.append(M['green']); bpy.context.active_object.name = f'2 Plante {i+1}'
-box('2 Lænestol sæde', 0.75, 1.4, 2.6, 3.2, 0.2, 0.45, M['sage'])
-box('2 Lænestol ryg', 1.3, 1.4, 2.6, 3.2, 0.45, 0.85, M['sage'])
-bpy.ops.mesh.primitive_cylinder_add(radius=0.15, depth=0.4, location=(2.05, 0.4, 0.2))
-bpy.context.active_object.data.materials.append(M['pot'])
-bpy.ops.mesh.primitive_ico_sphere_add(radius=0.35, subdivisions=2, location=(2.05, 0.4, 0.75))
-bpy.context.active_object.data.materials.append(M['green'])
-# 3 Ler- og malebord 150 x 90 midt i rummet + skamler
-box('3 Lerbord plade', 1.5, 3.0, 1.5, 2.4, 0.72, 0.75, M['wood'])
-for xx in (1.55, 2.95):
-    for yy in (1.55, 2.35):
+        box(f'1 Kurv {i}-{k}', a + 0.08 + k * 0.17, a + 0.2 + k * 0.17, 4.01, 4.095, 1.15 + (k % 2) * 0.2, 1.25 + (k % 2) * 0.2, M['wood'])
+box('1 Hylde over hulplader', 0.75, 2.53, 3.86, 4.11, 1.75, 1.77, M['wood'])
+# 2 To skyggeplanter ved skovvinduet - gulvet holdes frit
+for i, (px, py, sz) in enumerate([(0.22, 2.2, 0.32), (0.22, 1.75, 0.28)]):
+    bpy.ops.mesh.primitive_cylinder_add(radius=sz * 0.45, depth=sz * 0.8, location=(px, py, sz * 0.4))
+    bpy.context.active_object.data.materials.append(M['pot'])
+    bpy.ops.mesh.primitive_ico_sphere_add(radius=sz * 0.9, subdivisions=2, location=(px, py, sz * 0.8 + sz * 0.8))
+    bpy.context.active_object.data.materials.append(M['green'])
+# 3 Ler- og malebord 90 x 150, drejet 90 grader (langside mod glasfacaden-dør-aksen)
+LX0, LX1, LY0, LY1 = 1.7, 2.6, 0.95, 2.45
+box('3 Lerbord plade', LX0, LX1, LY0, LY1, 0.72, 0.75, M['wood'])
+for xx in (LX0 + 0.05, LX1 - 0.05):
+    for yy in (LY0 + 0.05, LY1 - 0.05):
         box('3 Ben', xx - 0.02, xx + 0.02, yy - 0.02, yy + 0.02, 0, 0.72, M['black'])
-box('3 Ler', 2.0, 2.3, 1.8, 2.05, 0.75, 0.85, M['clay'])
-for i, (sx, sy) in enumerate([(1.9, 1.25), (2.6, 1.25), (1.9, 2.65), (2.6, 2.65)]):
-    bpy.ops.mesh.primitive_cylinder_add(radius=0.17, depth=0.04, location=(sx, sy, 0.6))
-    bpy.context.active_object.data.materials.append(M['pine'])
-    box(f'3 Skammel ben {i}', sx - 0.02, sx + 0.02, sy - 0.02, sy + 0.02, 0, 0.58, M['black'])
-# 4 3D-printer ved fast glasparti
-box('4 Printerbord', 3.4, 4.0, 0.35, 0.95, 0.72, 0.75, M['wood'])
-box('4 Printerbord ben', 3.42, 3.98, 0.37, 0.93, 0.0, 0.72, M['shelfw'])
-box('4 3D-printer', 3.5, 3.9, 0.45, 0.85, 0.75, 1.15, M['grey'])
-# 5 Symaskine på kommodevæggen
-box('5 Sybord', 3.46, 4.06, 1.0, 2.1, 0.72, 0.75, M['wood'])
-for yy in (1.03, 2.07):
-    box('5 Ben', 3.48, 3.52, yy - 0.02, yy + 0.02, 0, 0.72, M['black'])
-box('5 Symaskine', 3.7, 3.95, 1.35, 1.8, 0.75, 1.05, M['door'])
-box('5 Stol', 3.0, 3.35, 1.4, 1.75, 0.42, 0.46, M['pine'])
-# 6 Reoler langs sengevæggen med klare kasser
-def ladder(name, x0):
-    box(name + ' stolpe v', x0, x0 + 0.04, 3.72, 3.76, 0, 1.6, M['pine'])
-    box(name + ' stolpe h', x0 + 0.56, x0 + 0.6, 3.72, 3.76, 0, 1.6, M['pine'])
+box('3 Ler', 2.0, 2.3, 1.5, 1.75, 0.75, 0.85, M['clay'])
+# Kontorstol (2 stk.)
+def office_chair(name, x, y, facing):
+    import math as _m
+    box(name + ' sæde', x - 0.24, x + 0.24, y - 0.24, y + 0.24, 0.45, 0.52, M['black'])
+    bx, by = x - _m.cos(facing) * 0.24, y - _m.sin(facing) * 0.24
+    dx, dy = abs(_m.sin(facing)) * 0.22 + 0.02, abs(_m.cos(facing)) * 0.22 + 0.02
+    box(name + ' ryg', bx - dx, bx + dx, by - dy, by + dy, 0.55, 1.0, M['black'])
+    box(name + ' stamme', x - 0.03, x + 0.03, y - 0.03, y + 0.03, 0.1, 0.45, M['grey'])
+    box(name + ' fod', x - 0.3, x + 0.3, y - 0.3, y + 0.3, 0.05, 0.08, M['grey'])
+office_chair('Kontorstol 1', 1.25, 3.15, math.pi / 2)  # ved langbordet
+office_chair('Kontorstol 2', 2.2, 3.15, math.pi / 2)  # ved symaskinen
+# 4 3D-printer i hjørnet ved skovvinduet (stikkontakt 47 cm fra hjørnet)
+box('4 Printerbord', 0.0, 0.6, 3.51, 4.11, 0.72, 0.75, M['wood'])
+box('4 Printerbord ben', 0.02, 0.58, 3.52, 4.08, 0.0, 0.72, M['shelfw'])
+box('4 3D-printer', 0.1, 0.5, 3.6, 4.0, 0.75, 1.15, M['grey'])
+# 5 Symaskine på langbordet (forlænger til stikkontakten 22 cm fra enden)
+box('5 Symaskine', 1.95, 2.4, 3.75, 4.0, 0.75, 1.05, M['door'])
+# 6 To stigereoler med klare kasser, med ben (ingen boring i gulv)
+def ladder(name, x0, y0, along_y=False):
+    def b(nm, a0, a1, c0, c1, z0, z1, m):
+        if along_y: box(nm, c0, c1, a0, a1, z0, z1, m)
+        else: box(nm, a0, a1, c0, c1, z0, z1, m)
+    d0, d1 = (y0, y0 + 0.38) if not along_y else (x0 - 0.38, x0)
+    a0 = x0 if not along_y else y0
+    b(name + ' stolpe v', a0, a0 + 0.04, d0, d0 + 0.04, 0, 1.6, M['pine'])
+    b(name + ' stolpe h', a0 + 0.56, a0 + 0.6, d0, d0 + 0.04, 0, 1.6, M['pine'])
     for z in (0.1, 0.45, 0.8, 1.15, 1.5):
-        box(name + f' hylde {z}', x0, x0 + 0.6, 3.72, 4.1, z, z + 0.02, M['shelfw'])
+        b(name + f' hylde {z}', a0, a0 + 0.6, d0, d1, z, z + 0.02, M['shelfw'])
         if z < 1.4:
-            box(name + f' kasse {z}', x0 + 0.06, x0 + 0.54, 3.78, 4.06, z + 0.02, z + 0.25, M['box'])
-ladder('6 Reol A', 0.35)
-ladder('6 Reol B', 2.6)
-box('6 Kallax', 1.05, 2.52, 3.72, 4.11, 0, 1.47, M['shelfw'])
-for c in range(3):
-    for r in range(3):
-        x0 = 1.08 + c * 0.48; z0 = 0.03 + r * 0.48
-        box(f'6 Kallax kasse {c}{r}', x0 + 0.03, x0 + 0.42, 3.69, 4.0, z0 + 0.03, z0 + 0.38, M['box'])
+            b(name + f' kasse {z}', a0 + 0.06, a0 + 0.54, d0 + 0.06, d1 - 0.04, z + 0.02, z + 0.25, M['box'])
+ladder('6 Reol A', 4.06, 0.9, along_y=True)    # kommodevæggen
+ladder('6 Reol B', 0.38, 0.45, along_y=True)   # okkervæggen ved skabet
 # Gul rullevogn ved arbejdsbordet
 for z in (0.15, 0.45, 0.75):
-    box(f'Rullevogn {z}', 0.75, 1.2, 0.2, 0.55, z, z + 0.12, M['yellow'])
+    box(f'Rullevogn {z}', 0.05, 0.45, 1.15, 1.5, z, z + 0.12, M['yellow'])
 
 # Spejlvend modellen, så den matcher rummet (okkervæg til venstre set fra døren)
 import bmesh
@@ -238,7 +239,7 @@ def cam(name, loc, target, lens=18, ortho=None):
         c.data.type = 'ORTHO'; c.data.ortho_scale = ortho
     return c
 
-top = cam('Kamera ovenfra', (-2.0, 2.05, 9.0), (-2.0, 2.0501, 0), ortho=4.75)
+top = cam('Kamera ovenfra', (-2.0, 2.05, 9.0), (-2.0, 2.0501, 0), ortho=4.8)
 top.rotation_euler = (0, 0, math.pi)
 persp = cam('Kamera fra døren', (-3.05, 3.5, 1.6), (-1.2, 0.5, 0.9), lens=16)
 persp2 = cam('Kamera mod skovvindue', (-3.6, 0.5, 1.6), (-0.3, 3.0, 0.9), lens=16)
@@ -246,6 +247,7 @@ persp2 = cam('Kamera mod skovvindue', (-3.6, 0.5, 1.6), (-0.3, 3.0, 0.9), lens=1
 bpy.ops.wm.save_as_mainfile(filepath=f"{OUT}/model.blend")
 for c, fn in [(top, 'ovenfra'), (persp, 'fra-doeren'), (persp2, 'mod-skovvindue')]:
     sc.camera = c
+    sc.render.resolution_x, sc.render.resolution_y = (1100, 1100) if c is top else (1400, 1000)
     sc.render.filepath = f"{OUT}/billeder/{fn}.png"
     bpy.ops.render.render(write_still=True)
     print('rendered', fn)
