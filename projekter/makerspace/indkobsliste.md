@@ -47,11 +47,14 @@ Genbruges: Kallax 3x3 (114 x 114 x 35) og de fire hjul (8 cm, tjek at to har bre
 - [ ] Skruer/beslag til vægmontering (sælges ikke med pladen - IKEA henviser til TRIXIG). Til Kallax-enderne: korte skruer i de massive kanter.
 - [ ] Tilbehør efter behov: kroge, små kurve, klare beholdere med låg (3-pak, godt til perler).
 
-### Små hylder med kant - MOSSLANDA billedhylde (12 cm dyb, rille/kant)
-- [ ] 3 x MOSSLANDA 115 cm over sybordet (bordet er 120 cm) - erstatter "hyldesystemet" i tegningen.
-- [ ] 1 x MOSSLANDA 115 cm + 1 x 55 cm over langbordet (erstatter hylden over hulpladerne).
+### Væghylder - blanding i hvidt og lyst træ (matcher EKENABBEN)
+Reolerne er IKEA EKENABBEN (asp/hvid, 70 x 34 x 154 og 70 x 34 x 86). Serien har ingen væghylder.
+- [ ] 1 x BERGSHULT væghylde, hvid, 120 cm, med konsoller - øverst over sybordet til kasser. Tjek dybden (højst 25-30 cm).
+- [ ] 2 x MOSSLANDA billedhylde, hvid, 115 cm - under BERGSHULT over sybordet (glas med pensler, trådruller).
+- [ ] 1 x MOSSLANDA 115 cm + 1 x MOSSLANDA 55 cm, hvid - over hulpladerne ved langbordet.
 - [ ] Vægskruer og rawlplugs (følger ikke med).
-- Bemærk: max. ca. 5 kg på 55 cm og 7,5 kg på 115 cm. Fint til glas med knapper og perler, ikke til tunge kasser.
+- Bemærk: MOSSLANDA er 12 cm dyb med rille og bærer ca. 5 kg (55 cm) / 7,5 kg (115 cm). Kun lette ting.
+- Mulig senere: 1 x EKENABBEN 70 x 34 x 86 mere på kommodevæggen, hvis opbevaringen bliver for lille.
 
 ## Resten af rummet (afklares senere)
 - [ ] Maling i varm grågrøn (jem & fix, indendørsmaling) til okker- og sengevæggen: ca. 16 m², to lag, ca. 3-4 liter. Farven er ikke valgt.

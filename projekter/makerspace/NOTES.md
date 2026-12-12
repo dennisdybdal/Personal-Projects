@@ -21,12 +21,12 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Vægge: hvide med struktur.
 
 ## Zoner (version 3, 12. december kl. 15.30)
-1. Langbord, 60 cm dybt, langs sengevæggen fra printerbordet til indhakket ved døren (ca. 268 cm i modellen), med hulplader og hylde over. Til tegning og perler.
+1. Langbord, 60 cm dybt, langs sengevæggen fra printerbordet til indhakket ved døren (ca. 268 cm i modellen), med 3 SKÅDIS og MOSSLANDA 115 + 55 cm over. Til tegning og perler.
 2. To små skyggeplanter i lysningen ved skovvinduet. Gulvet foran vinduet holdes frit.
 3. Midterbord på hjul til ler og maling: den gamle Kallax 3x3 (114 x 114 x 35) saves over i to halvdele, der stilles ryg mod ryg (114 x 70). Bundplade 18 mm 5 cm inde, de eksisterende hjul (8 cm), samleplade 70 x 114 og bordplade 134 x 90 i krydsfiner (10 cm overhæng). Overflade ca. 71-73 cm. De savede kanter vender op under bordpladen og forstærkes med lister. SKÅDIS 56 x 56 i hver ende. Rester af krydsfiner bliver til lerplader. Indkøb: se indkobsliste.md.
 4. 3D-printer på sit eget lille bord i hjørnet ved skovvinduet, ved stikkontakten 47 cm fra hjørnet.
-5. Syplads på okkervæggen mellem skabet og skovvinduet: bord 120 x 60 ved stikkontakten (150 fra skabet) og et hyldesystem på væggen med klare kasser.
-6. Kommodevæggen, tæt mod glasset: høj reol 70 x 35 x 153 (længst fra døren), lav reol 70 x 35 x 85 med hulplade over, RÅSKOG-rullevogn (ca. 35 x 45 x 78). Ca. 60 cm fri før døren.
+5. Syplads på okkervæggen mellem skabet og skovvinduet: bord 120 x 60 ved stikkontakten (150 fra skabet). Over bordet: BERGSHULT 120 cm (hvid) øverst og 2 x MOSSLANDA 115 cm (hvid) under.
+6. Kommodevæggen, tæt mod glasset (IKEA EKENABBEN asp/hvid): høj reol 70 x 35 x 153 (længst fra døren), lav reol 70 x 35 x 85 med hulplade over, RÅSKOG-rullevogn (ca. 35 x 45 x 78). Ca. 60 cm fri før døren.
 7. Skabet med klare kasser.
 8. Lysplanter på en lav plantebænk foran det faste glasparti.
 - To kontorstole: én ved langbordet og én ved sybordet. Ingen taburetter.

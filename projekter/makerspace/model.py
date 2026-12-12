@@ -144,6 +144,22 @@ for i, px in enumerate((3.4, 3.58, 3.76)):
     bpy.context.active_object.data.materials.append(M['pot'])
     bpy.ops.mesh.primitive_ico_sphere_add(radius=0.11, subdivisions=2, location=(px, 0.15, 0.66))
     bpy.context.active_object.data.materials.append(M['green'])
+M['white_shelf'] = mat('Hvid hylde (MOSSLANDA/BERGSHULT)', srgb('#F5F5F2'), 0.4)
+M['jar'] = mat('Glas', (0.9, 0.95, 1.0), glass=True)
+def mosslanda_x(name, x0, length, z, wall_y=4.11):
+    # langs sengevæggen (y = wall_y), dybde mod rummet
+    box(name, x0, x0 + length, wall_y - 0.12, wall_y, z, z + 0.02, M['white_shelf'])
+    box(name + ' kant', x0, x0 + length, wall_y - 0.12, wall_y - 0.11, z + 0.02, z + 0.04, M['white_shelf'])
+    for k in range(int(length / 0.18)):
+        bpy.ops.mesh.primitive_cylinder_add(radius=0.035, depth=0.1, location=(x0 + 0.1 + k * 0.18, wall_y - 0.06, z + 0.07))
+        bpy.context.active_object.data.materials.append(M['jar'])
+def mosslanda_y(name, y0, length, z):
+    # langs okkervæggen (x = 0)
+    box(name, 0, 0.12, y0, y0 + length, z, z + 0.02, M['white_shelf'])
+    box(name + ' kant', 0.11, 0.12, y0, y0 + length, z + 0.02, z + 0.04, M['white_shelf'])
+    for k in range(int(length / 0.18)):
+        bpy.ops.mesh.primitive_cylinder_add(radius=0.035, depth=0.1, location=(0.06, y0 + 0.1 + k * 0.18, z + 0.07))
+        bpy.context.active_object.data.materials.append(M['jar'])
 # 1 Langbord 60 cm dybt langs sengevæggen med hulplader over (fra kl. 14:56)
 box('1 Langbord plade', 0.65, 3.33, 3.51, 4.11, 0.72, 0.75, M['wood'])
 for xx in (0.68, 1.99, 3.3):
@@ -152,7 +168,8 @@ for i, (a, b_) in enumerate([(0.75, 1.31), (1.36, 1.92), (1.97, 2.53)]):
     box(f'1 Hulplade {i+1}', a, b_, 4.095, 4.11, 1.0, 1.56, M['peg'])
     for k in range(3):
         box(f'1 Kurv {i}-{k}', a + 0.08 + k * 0.17, a + 0.2 + k * 0.17, 4.01, 4.095, 1.15 + (k % 2) * 0.2, 1.25 + (k % 2) * 0.2, M['wood'])
-box('1 Hylde over hulplader', 0.75, 2.53, 3.86, 4.11, 1.75, 1.77, M['wood'])
+mosslanda_x('1 MOSSLANDA 115', 0.75, 1.15, 1.7)
+mosslanda_x('1 MOSSLANDA 55', 1.95, 0.55, 1.7)
 # 2 To skyggeplanter ved skovvinduet - gulvet holdes frit
 for i, (px, py, sz) in enumerate([(-0.08, 2.56, 0.2), (-0.08, 3.26, 0.22)]):
     bpy.ops.mesh.primitive_cylinder_add(radius=sz * 0.45, depth=sz * 0.8, location=(px, py, sz * 0.4))
@@ -203,12 +220,14 @@ box('5 Sybord', 0.0, 0.6, 1.0, 2.2, 0.72, 0.75, M['wood'])
 for yy in (1.03, 2.17):
     box('5 Ben', 0.52, 0.56, yy - 0.02, yy + 0.02, 0, 0.72, M['black'])
 box('5 Symaskine', 0.15, 0.4, 1.35, 1.8, 0.75, 1.05, M['door'])
-for yy in (1.05, 2.13):
-    box('5 Hyldeskinne', 0, 0.02, yy, yy + 0.02, 1.05, 1.95, M['black'])
-for z in (1.15, 1.5, 1.85):
-    box(f'5 Væghylde {z}', 0, 0.25, 1.02, 2.18, z, z + 0.02, M['wood'])
-    for k in range(4):
-        box(f'5 Kasse {z}-{k}', 0.03, 0.22, 1.08 + k * 0.27, 1.3 + k * 0.27, z + 0.02, z + 0.16, M['box'])
+# Over sybordet: BERGSHULT 120 cm (hvid, dybde antaget 20 cm) øverst + 2 x MOSSLANDA 115 cm
+box('5 BERGSHULT 120', 0, 0.2, 1.0, 2.2, 1.85, 1.87, M['white_shelf'])
+for yy in (1.15, 2.03):
+    box('5 BERGSHULT konsol', 0, 0.16, yy, yy + 0.02, 1.72, 1.85, M['pine'])
+for k in range(4):
+    box(f'5 Kasse {k}', 0.03, 0.18, 1.06 + k * 0.28, 1.3 + k * 0.28, 1.87, 2.02, M['box'])
+mosslanda_y('5 MOSSLANDA 115 nederst', 1.02, 1.15, 1.2)
+mosslanda_y('5 MOSSLANDA 115 øverst', 1.02, 1.15, 1.48)
 # 6 Reoler langs kommodevæggen (målt): høj 70x35x153, lav 70x35x85, RÅSKOG ca. 35x45x78.
 #   Tæt mod glasset, høj reol længst fra døren. Ben - der bores ikke i gulvet.
 def shelf(name, y0, height, levels):
