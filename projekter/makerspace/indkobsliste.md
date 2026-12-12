@@ -2,43 +2,47 @@
 
 Sidst opdateret 12. december 2026. Sæt kryds, når noget er købt.
 
+**Butik:** Næsten alt kan købes i jem & fix i én tur. Kun SKÅDIS-hulpladerne skal købes i IKEA.
+- jem & fix har ikke fagpersonale i butikkerne, og det er ikke bekræftet, at de skærer plader til. Ring og spørg, eller sav selv.
+- Varer købt i butikken kan ikke leveres hjem, men man kan låne en trailer gratis via Freetrailer. En hel plade på 122 x 244 kan ikke være i en almindelig bil.
+
 ## Midterbordet (Kallax 3x3 savet over, på hjul)
 
 Genbruges: Kallax 3x3 (114 x 114 x 35) og de fire hjul (8 cm, tjek at to har bremse).
 
 ### Træ
-- [ ] Krydsfinerplade 18 mm, 122 x 244 cm (hel plade). Skæres til:
+- [ ] Krydsfinerplade 18 mm, 122 x 244 cm (hel plade) - jem & fix (har krydsfiner i 122 x 244; tjek at 18 mm er på lager). Skæres til:
   - bordplade 134 x 90 cm
   - samleplade 70 x 114 cm (oven på de to Kallax-halvdele)
   - resten: lerplader, fx 30 x 40 cm
-- [ ] Ekstra krydsfiner 18 mm, mindst 60 x 104 cm, til bundplade (5 cm inde fra kanten hele vejen rundt). Den kan ikke skæres ud af samme plade. Spørg efter et restestykke eller en halv plade.
-- [ ] Fyrrelister til at lukke de hule, savede kanter på Kallax (mål hulrummet, når du har savet - ofte ca. 25-30 mm), ca. 4 m.
+- [ ] Ekstra krydsfiner 18 mm, mindst 60 x 104 cm - jem & fix (se efter mindre plader eller reststykker), til bundplade (5 cm inde fra kanten hele vejen rundt). Den kan ikke skæres ud af samme plade. Spørg efter et restestykke eller en halv plade.
+- [ ] Fyrrelister (jem & fix, træ & lister) til at lukke de hule, savede kanter på Kallax (mål hulrummet, når du har savet - ofte ca. 25-30 mm), ca. 4 m.
 - Tip: få byggemarkedet til at skære pladerne til.
 
 ### Samling
-- [ ] Trælim, vandfast (D3), 1 flaske: til lister i kanterne og mellem de to Kallax-halvdele.
-- [ ] Små vinkelbeslag, ca. 40 x 40 mm, 12-16 stk.: samler halvdelene med samlepladen.
-- [ ] Skruer 3,5 x 16 mm (1 æske): vinkelbeslag ind i Kallax og krydsfiner.
-- [ ] Skruer 4 x 30 mm (1 æske): samleplade og bundplade op i Kallax-kanterne (hvor materialet er massivt) og bordpladen fra undersiden gennem samlepladen (30 mm går ikke igennem 2 x 18 mm).
-- [ ] Skruer 4,5 x 25 mm, 16 stk.: hjulene i bundpladen.
-- [ ] Malertape: på savestregen, så spånpladen ikke flosser.
+- [ ] Trælim, vandfast (D3), 1 flaske - jem & fix: til lister i kanterne og mellem de to Kallax-halvdele.
+- [ ] Små vinkelbeslag, ca. 40 x 40 mm, 12-16 stk. - jem & fix (40 x 40 x 15 mm i 2-pak, eller 40 x 40 i 50-pak): samler halvdelene med samlepladen.
+- [ ] Skruer 3,5 x 16 mm (1 æske) - jem & fix: vinkelbeslag ind i Kallax og krydsfiner.
+- [ ] Skruer 4 x 30 mm (1 æske) - jem & fix: samleplade og bundplade op i Kallax-kanterne (hvor materialet er massivt) og bordpladen fra undersiden gennem samlepladen (30 mm går ikke igennem 2 x 18 mm).
+- [ ] Skruer 4,5 x 25 mm, 16 stk. - jem & fix: hjulene i bundpladen.
+- [ ] Malertape - jem & fix: på savestregen, så spånpladen ikke flosser.
 
 ### Overflade
-- [ ] Slibepapir korn 120 og 180.
-- [ ] Hårdvoksolie eller lak til kanter og underside. Lad toppen være rå, så leret ikke klistrer, eller lak den og læg lærred på, når I arbejder med ler.
+- [ ] Slibepapir korn 120 og 180 - jem & fix.
+- [ ] Hårdvoksolie eller lak (jem & fix, maling & kemi) til kanter og underside. Lad toppen være rå, så leret ikke klistrer, eller lak den og læg lærred på, når I arbejder med ler.
 - [ ] Stykke lærred, ca. 100 x 70 cm (valgfrit).
 
 ### Hulplader
-- [ ] 2 x IKEA SKÅDIS 56 x 56 cm, en i hver ende af bordet.
+- [ ] 2 x IKEA SKÅDIS 56 x 56 cm - kun IKEA, en i hver ende af bordet.
 - [ ] SKÅDIS-kroge og små kurve efter behov.
 
 ### Værktøj (tjek, hvad du har)
 - Sav med fin tand eller dyksav med skinne, tvinger, skruemaskine, vinkel, målebånd.
 
 ## Resten af rummet (afklares senere)
-- [ ] Maling i varm grågrøn til okker- og sengevæggen: ca. 16 m², to lag, ca. 3-4 liter. Farven er ikke valgt.
+- [ ] Maling i varm grågrøn (jem & fix, indendørsmaling) til okker- og sengevæggen: ca. 16 m², to lag, ca. 3-4 liter. Farven er ikke valgt.
 - [ ] Hulplader og hylde over langbordet.
 - [ ] Hyldesystem og bord 120 x 60 til sypladsen.
 - [ ] Langbordets plade, 60 cm dyb (længde ikke afklaret).
 - [ ] Lav plantebænk foran det faste glasparti.
-- [ ] Forlængerledninger med jord til printer og symaskine.
+- [ ] Forlængerledninger med jord til printer og symaskine - jem & fix (elartikler).
