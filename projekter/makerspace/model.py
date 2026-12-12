@@ -239,10 +239,24 @@ box('4 AMS lite', 0.52, 0.8, 3.75, 4.05, LB_TOP, LB_TOP + 0.3, M['grey'])
 # Sybord: genbrugt skrivebord i massiv eg 186 x 62,5 på skrå metalbukke (omvendt V), sprøjtemales
 SY0, SY1 = 0.40, 2.26
 box('5 Sybord eg 186 x 62,5', 0.0, 0.625, SY0, SY1, 0.70, 0.73, M['wood'])
-for yy in (SY0 + 0.12, SY1 - 0.12):
-    for xx in (0.08, 0.54):
-        box('5 Bukkeben', xx - 0.015, xx + 0.015, yy - 0.015, yy + 0.015, 0.0, 0.70, M['black'])
-    box('5 Bukketop', 0.06, 0.56, yy - 0.015, yy + 0.015, 0.67, 0.70, M['black'])
+def rod(name, p0, p1, r, m):
+    # firkantet metalrør mellem to punkter
+    a, b = Vector(p0), Vector(p1); d = b - a
+    bpy.ops.mesh.primitive_cube_add(size=1)
+    o = bpy.context.active_object; o.name = name
+    o.scale = (r * 2, r * 2, d.length)
+    o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = Vector((0, 0, 1)).rotation_difference(d)
+    o.location = (a + b) / 2
+    bpy.ops.object.transform_apply(location=False, rotation=True, scale=True)
+    o.data.materials.append(m)
+    return o
+# Bukke som på foto 12. december: A-form set forfra (skrå ben ud mod enderne), tværstang lavt, mørkegrå
+for i, yy in enumerate((SY0 + 0.22, SY1 - 0.22)):
+    for xx in (0.07, 0.555):
+        rod('5 Bukkeben', (xx, yy - 0.05, 0.70), (xx, yy - 0.22, 0.0), 0.013, M['black'])
+        rod('5 Bukkeben', (xx, yy + 0.05, 0.70), (xx, yy + 0.22, 0.0), 0.013, M['black'])
+        rod('5 Bukke tværstang', (xx, yy - 0.18, 0.15), (xx, yy + 0.18, 0.15), 0.01, M['black'])
+    box('5 Bukketop', 0.055, 0.57, yy - 0.06, yy + 0.06, 0.685, 0.70, M['black'])
 box('5 Symaskine', 0.15, 0.4, 1.1, 1.55, 0.73, 1.03, M['door'])
 # Over sybordet: BERGSHULT 120 cm (hvid, dybde antaget 20 cm) øverst + 2 x MOSSLANDA 115 cm
 box('5 BERGSHULT 120', 0, 0.2, 1.0, 2.2, 1.85, 1.87, M['white_shelf'])
@@ -256,11 +270,13 @@ mosslanda_y('5 MOSSLANDA 115 øverst', 1.02, 1.15, 1.48)
 #   Tæt mod glasset, høj reol længst fra døren. Ben - der bores ikke i gulvet.
 def shelf(name, y0, height, levels):
     x0, x1 = 4.06 - 0.35, 4.06
-    for yy in (y0, y0 + 0.66):
-        box(name + ' stolpe', x0, x1, yy, yy + 0.04, 0, height, M['pine'])
+    # EKENABBEN: åben ramme af tynde stolper (3 x 3 cm) i hjørnerne, hvide hylder imellem - ingen sider eller bagplade
+    for xx in (x0, x1 - 0.03):
+        for yy in (y0, y0 + 0.67):
+            box(name + ' stolpe', xx, xx + 0.03, yy, yy + 0.03, 0, height, M['pine'])
     for k in range(levels):
         z = 0.08 + k * (height - 0.12) / (levels - 1)
-        box(name + f' hylde {k}', x0, x1, y0, y0 + 0.7, z, z + 0.02, M['shelfw'])
+        box(name + f' hylde {k}', x0, x1, y0 + 0.03, y0 + 0.67, z, z + 0.02, M['shelfw'])
         if z < height - 0.2:
             box(name + f' kasse {k}', x0 + 0.04, x1 - 0.04, y0 + 0.07, y0 + 0.63, z + 0.02, z + 0.24, M['box'])
 shelf('6 Høj reol', 0.32, 1.53, 5)
@@ -271,7 +287,10 @@ for k in range(3):
 shelf('6 Høj reol 2', 1.80, 1.53, 5)
 # RÅSKOG rullevogn ved sybordet (mellem skabshjørnet og sybordet)
 for z in (0.15, 0.42, 0.68):
-    box(f'6 RÅSKOG {z}', 0.02, 0.38, 0.0, 0.36, z, z + 0.1, M['yellow'])
+    box(f'6 RÅSKOG {z}', 0.025, 0.375, 0.005, 0.355, z, z + 0.1, M['yellow'])
+for i, (px, py) in enumerate([(0.02, 0.0), (0.36, 0.0), (0.02, 0.34), (0.36, 0.34)]):
+    box(f'6 RÅSKOG stolpe {i}', px, px + 0.02, py, py + 0.02, 0.05, 0.78, M['yellow'])
+    box(f'6 RÅSKOG hjul {i}', px - 0.01, px + 0.03, py - 0.01, py + 0.03, 0.0, 0.05, M['black'])
 
 # Spejlvend modellen, så den matcher rummet (okkervæg til venstre set fra døren)
 import bmesh

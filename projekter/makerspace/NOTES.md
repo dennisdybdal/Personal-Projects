@@ -22,6 +22,8 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Stikkontakter: to på sengevæggen (47 fra hjørnet ved okkervæggen og 22 fra enden ved døren), én på okkervæggen 150 fra skabet.
 - Gulv: lyst gråligt egetræslaminat, brede planker med knaster. Gulvvarme, ingen radiator. Der må ikke bores i gulvet - reoler skal have ben.
 - Vægge: hvide med struktur.
+- Sybordet (foto 12. december): egetræsplade på to mørkegrå IKEA-bukke i A-form med lav tværstang. Kontorstolen er en ældre IKEA-kontorstol (varenr. 900.225.97, fra 1999) med sort net og armlæn.
+- EKENABBEN-reolerne er en åben ramme af tynde træstolper, der går hele vejen op og bærer hvide hylder - ingen massive sider eller bagplade.
 
 ## Zoner (version 3, 12. december kl. 15.30)
 1. Langbord, væghængt fra okkervæggen til indhakket ved døren (ca. 335 cm), 61 cm dybt, dobbelt krydsfiner 2 x 18 mm på lægter i tre vægge (armeret beton) og to justerbare ben på forkanten (ca. 110 og 220 cm fra okkervæggen), så pladen ikke giver sig, når der lænes på den. 3D-printer og AMS lite står i hjørnet ved okkervæggen (ca. 80 cm). 3 SKÅDIS ved siden af printeren, mest med små SKÅDIS-hylder til at lægge blyanter og ting fra sig (ikke på bordet), og MOSSLANDA 115 + 55 cm over. Store tuspakker stilles stadig væk i kasser. Til tegning og perler.
@@ -55,3 +57,4 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Langbordets længde: hvor lang er pladen? Modellen bruger ca. 268 cm.
 - Printeren (Bambu A1) ryster sit bord. Derfor står den på sit eget bord og ikke på langbordet.
 - Lagerplads uden Kallax: skab, to reoler, hyldesystem og hulplader. Er det nok?
+
