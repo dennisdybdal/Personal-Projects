@@ -23,7 +23,7 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Vægge: hvide med struktur.
 
 ## Zoner (version 3, 12. december kl. 15.30)
-1. Langbord, væghængt fra okkervæggen til indhakket ved døren (ca. 335 cm), 61 cm dybt, dobbelt krydsfiner 2 x 18 mm på lægter i tre vægge (armeret beton) og to justerbare ben på forkanten (ca. 110 og 220 cm fra okkervæggen), så pladen ikke giver sig, når der lænes på den. 3D-printer og AMS lite står i hjørnet ved okkervæggen (ca. 80 cm). 3 SKÅDIS og MOSSLANDA 115 + 55 cm over. Til tegning og perler.
+1. Langbord, væghængt fra okkervæggen til indhakket ved døren (ca. 335 cm), 61 cm dybt, dobbelt krydsfiner 2 x 18 mm på lægter i tre vægge (armeret beton) og to justerbare ben på forkanten (ca. 110 og 220 cm fra okkervæggen), så pladen ikke giver sig, når der lænes på den. 3D-printer og AMS lite står i hjørnet ved okkervæggen (ca. 80 cm). 3 SKÅDIS ved siden af printeren, mest med små SKÅDIS-hylder til at lægge blyanter og ting fra sig (ikke på bordet), og MOSSLANDA 115 + 55 cm over. Store tuspakker stilles stadig væk i kasser. Til tegning og perler.
 2. To små skyggeplanter i lysningen ved skovvinduet. Gulvet foran vinduet holdes frit.
 3. Midterbord på hjul til ler og maling: den gamle Kallax 3x3 (114 x 114 x 35) saves over i to halvdele, der stilles ryg mod ryg (114 x 70). Bundplade 18 mm 5 cm inde, de eksisterende hjul (8 cm), samleplade 70 x 114 og bordplade 134 x 90 i krydsfiner (10 cm overhæng). Overflade ca. 71-73 cm. De savede kanter vender op under bordpladen og forstærkes med lister. SKÅDIS 56 x 56 i hver ende. Rester af krydsfiner bliver til lerplader. Indkøb: se indkobsliste.md.
 4. 3D-printer + AMS lite på langbordet i hjørnet ved skovvinduet, ved stikkontakten 47 cm fra hjørnet. Hvis den ryster: tung flise + gummimåtte under.
@@ -44,6 +44,8 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Vægfarven skal have lidt varme. Varm grågrøn på okker- og sengevæg er et forslag.
 
 ## Åbne spørgsmål
+- Kallax (midterbordet) skal males. Farve vælges sammen med væggene, benene og gardinet.
+- Udstillingsvæg til Bos 3D-print (drager, inhalator, små figurer) - Bos ønske. Forslag: SKÅDIS med små hylder i feltet på okkervæggen, hvor skovvinduet skal skæres ud (der går 1/2-1 år), og den flyttes, når vinduet kommer. Placering ikke besluttet.
 - Gardin: det mørkeblå velourgardin tager næsten alt lys. Nyt gardin vælges, når vægfarven er besluttet.
 - Vægfarve og farve til sybordets metalben besluttes sammen.
 - Strøm: der er ingen stikkontakt ved glasfacaden eller på kommodevæggen (bortset fra den høje dobbeltdåse over reolen - er det strøm eller antenne?). Printer og symaskine står i dag langt fra strøm.

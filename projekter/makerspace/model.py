@@ -172,8 +172,11 @@ for i, lx in enumerate((1.10, 2.22)):
     box(f'1 Justerbart ben {i+1} (fx OLOV)', lx, lx + 0.04, LB_Y0 + 0.04, LB_Y0 + 0.08, 0, LB_TOP - 0.036, M['shelfw'])
 for i, (a, b_) in enumerate([(0.95, 1.51), (1.56, 2.12), (2.17, 2.73)]):
     box(f'1 Hulplade {i+1}', a, b_, 4.095, 4.11, 1.0, 1.56, M['peg'])
-    for k in range(3):
-        box(f'1 Kurv {i}-{k}', a + 0.08 + k * 0.17, a + 0.2 + k * 0.17, 4.01, 4.095, 1.15 + (k % 2) * 0.2, 1.25 + (k % 2) * 0.2, M['wood'])
+    # mest små SKÅDIS-hylder (aflægning af blyanter og små ting), lidt kroge/bægre
+    for k, (ox, z) in enumerate([(0.03, 1.10), (0.17, 1.34), (0.03, 1.48)]):
+        box(f'1 SKÅDIS hylde {i}-{k}', a + ox, a + ox + 0.36, 4.0, 4.095, z, z + 0.012, M['shelfw'])
+        box(f'1 SKÅDIS hyldekant {i}-{k}', a + ox, a + ox + 0.36, 4.0, 4.006, z, z + 0.03, M['shelfw'])
+    box(f'1 Blyantsbæger {i}', b_ - 0.12, b_ - 0.05, 4.02, 4.09, 1.20, 1.29, M['wood'])
 mosslanda_x('1 MOSSLANDA 115', 0.95, 1.15, 1.7)
 mosslanda_x('1 MOSSLANDA 55', 2.18, 0.55, 1.7)
 # 2 To skyggeplanter ved skovvinduet - gulvet holdes frit

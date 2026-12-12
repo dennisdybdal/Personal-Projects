@@ -13,6 +13,14 @@ Sidst opdateret 12. december 2026. Sæt kryds, når noget er købt.
 
 Genbruges: Kallax 3x3 (114 x 114 x 35) og de fire hjul (8 cm, tjek at to har bremse).
 
+### Maling af Kallax
+Kallax er spånplade med glat folie, så almindelig maling skaller af uden forarbejde.
+- [ ] Slibesvamp, korn 120-180 - mat folien let op
+- [ ] Affedtning (fx grundrens)
+- [ ] Hæftegrunder til svære, glatte flader (spørg efter en, der kan bruges på laminat/folie), ca. 0,75 liter
+- [ ] Træ- og metalmaling til møbler, glans 40, ca. 0,75 liter (det er kun ydersiderne - rummene kan være hvide). Farve vælges sammen med væggene.
+- [ ] Lille skumrulle + pensel
+
 ### Træ
 - [ ] Krydsfinerplade 18 mm, 122 x 244 cm (hel plade) - jem & fix (har krydsfiner i 122 x 244; tjek at 18 mm er på lager). Skæres til:
   - bordplade 134 x 90 cm
@@ -48,6 +56,8 @@ Genbruges: Kallax 3x3 (114 x 114 x 35) og de fire hjul (8 cm, tjek at to har bre
 - [ ] 1 stk. over den lave reol på kommodevæggen
 - [ ] 2 stk. i enderne af midterbordet (Kallax)
 - [ ] Skruer/beslag til vægmontering (sælges ikke med pladen - IKEA henviser til TRIXIG). Til Kallax-enderne: korte skruer i de massive kanter.
+- [ ] SKÅDIS små hylder: ca. 3 pr. plade over langbordet = 9 stk. Til blyanter, viskelædere og ting, der er i brug (de store tuspakker skal stadig i kasse). Tjek dybden i IKEA-appen.
+- [ ] SKÅDIS bægre/beholdere til blyanter: 3 stk., ét pr. plade over langbordet.
 - [ ] Tilbehør efter behov: kroge, små kurve, klare beholdere med låg (3-pak, godt til perler).
 
 ### Væghylder - blanding i hvidt og lyst træ (matcher EKENABBEN)
@@ -76,6 +86,7 @@ Reolerne er IKEA EKENABBEN (asp/hvid, 70 x 34 x 154 og 70 x 34 x 86). Serien har
 - [ ] Trælim (samme flaske som til midterbordet) og skruer 4 x 30 mm til at samle de to lag
 
 ## Resten af rummet (afklares senere)
-- [ ] Maling i varm grågrøn (jem & fix, indendørsmaling) til okker- og sengevæggen: ca. 16 m², to lag, ca. 3-4 liter. Farven er ikke valgt.
+- [ ] Vægmaling til okker- og sengevæggen: ca. 16 m² (okkervæg ca. 10 m² minus vinduesfeltet, sengevæg ca. 8 m²), to lag = ca. 32 m². Med ca. 8-10 m² pr. liter giver det ca. 4 liter. Køb den spand, der rammer lige over. Glans 5 eller 10, så den kan vaskes. Farven er ikke valgt - vælges sammen med benfarven og gardinet. Butik: Flügger Farver eller jem & fix.
+- [ ] Hvis skovvinduet først kommer om et halvt til et helt år: mal okkervæggen nu, og regn med at pletmale rundt om vinduet bagefter. Gem en rest af malingen.
 - [ ] Lav plantebænk foran det faste glasparti.
 - [ ] Forlængerledninger med jord til printer og symaskine - jem & fix (elartikler).
