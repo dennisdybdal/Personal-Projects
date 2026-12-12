@@ -21,15 +21,18 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Vægge: hvide med struktur.
 
 ## Zoner (version 3, 12. december kl. 15.30)
-1. Langbord, 60 cm dybt, langs sengevæggen fra printerbordet til indhakket ved døren (ca. 268 cm i modellen), med 3 SKÅDIS og MOSSLANDA 115 + 55 cm over. Til tegning og perler.
+1. Langbord, væghængt fra okkervæggen til indhakket ved døren (ca. 335 cm), 61 cm dybt, dobbelt krydsfiner 2 x 18 mm på lægter i tre vægge (armeret beton) og ét justerbart ben midt på forkanten. 3D-printer og AMS lite står i hjørnet ved okkervæggen (ca. 80 cm). 3 SKÅDIS og MOSSLANDA 115 + 55 cm over. Til tegning og perler.
 2. To små skyggeplanter i lysningen ved skovvinduet. Gulvet foran vinduet holdes frit.
 3. Midterbord på hjul til ler og maling: den gamle Kallax 3x3 (114 x 114 x 35) saves over i to halvdele, der stilles ryg mod ryg (114 x 70). Bundplade 18 mm 5 cm inde, de eksisterende hjul (8 cm), samleplade 70 x 114 og bordplade 134 x 90 i krydsfiner (10 cm overhæng). Overflade ca. 71-73 cm. De savede kanter vender op under bordpladen og forstærkes med lister. SKÅDIS 56 x 56 i hver ende. Rester af krydsfiner bliver til lerplader. Indkøb: se indkobsliste.md.
-4. 3D-printer på sit eget lille bord i hjørnet ved skovvinduet, ved stikkontakten 47 cm fra hjørnet.
-5. Syplads på okkervæggen mellem skabet og skovvinduet: bord 120 x 60 ved stikkontakten (150 fra skabet). Over bordet: BERGSHULT 120 cm (hvid) øverst og 2 x MOSSLANDA 115 cm (hvid) under.
-6. Kommodevæggen, tæt mod glasset (IKEA EKENABBEN asp/hvid): høj reol 70 x 35 x 153 (længst fra døren), lav reol 70 x 35 x 85 med hulplade over, RÅSKOG-rullevogn (ca. 35 x 45 x 78). Ca. 60 cm fri før døren.
+4. 3D-printer + AMS lite på langbordet i hjørnet ved skovvinduet, ved stikkontakten 47 cm fra hjørnet. Hvis den ryster: tung flise + gummimåtte under.
+5. Syplads på okkervæggen mellem skabet og skovvinduet: genbrugt skrivebord i massiv eg 186 x 62,5 på skrå metalbukke (omvendt V), som sprøjtemales i rummets farve. Ved stikkontakten (150 fra skabet). Kan saves kortere. Over bordet: BERGSHULT 120 cm (hvid) øverst og 2 x MOSSLANDA 115 cm (hvid) under.
+6. Kommodevæggen (IKEA EKENABBEN asp/hvid, som på foto 12/12): høj 70 x 35 x 153, lav 70 x 35 x 85 med hulplade over, høj 70 x 35 x 153. RÅSKOG-rullevognen står ved sybordet.
+   - Indvendige mål i EKENABBEN: ca. 61,5 x 35 x højst 31,5 cm. 10 rum i alt. Kasser vælges senere (fx to pr. rum).
+   - Indvendige mål i Kallax (midterbordet): ca. 34 x 34 cm. Efter savning: 6 rum i fuld højde og 6 rum i halv højde (øverst under bordpladen).
 7. Skabet med klare kasser.
 8. Lysplanter på en lav plantebænk foran det faste glasparti.
 - To kontorstole: én ved langbordet og én ved sybordet. Ingen taburetter.
+- Lys: de to SINNERLIG-pendler (bambus) flyttes ind over midterbordet, ca. 65 cm over bordfladen. Pærerne er dekorative med synlig glødetråd - de skal beholdes.
 
 ## Beslutninger
 - Kommoden og Kallax skal ud (Kallax passer ikke til stilen og fylder for meget). Stigereolerne og den gule rullevogn bliver.
@@ -39,6 +42,8 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Vægfarven skal have lidt varme. Varm grågrøn på okker- og sengevæg er et forslag.
 
 ## Åbne spørgsmål
+- Gardin: det mørkeblå velourgardin tager næsten alt lys. Nyt gardin vælges, når vægfarven er besluttet.
+- Vægfarve og farve til sybordets metalben besluttes sammen.
 - Strøm: der er ingen stikkontakt ved glasfacaden eller på kommodevæggen (bortset fra den høje dobbeltdåse over reolen - er det strøm eller antenne?). Printer og symaskine står i dag langt fra strøm.
 - Skovvinduet er 220 højt, men overkanten skal flugte med 214. Det går ikke op uden at ændre enten højden eller overkanten.
 - Vinduet: tjek lokalplan, grundejerforening og om væggen er bærende, før hullet laves. Mal og byg vinduesvæggen sidst.

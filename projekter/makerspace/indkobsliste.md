@@ -57,11 +57,24 @@ Reolerne er IKEA EKENABBEN (asp/hvid, 70 x 34 x 154 og 70 x 34 x 86). Serien har
 - [ ] 1 x MOSSLANDA 115 cm + 1 x MOSSLANDA 55 cm, hvid - over hulpladerne ved langbordet.
 - [ ] Vægskruer og rawlplugs (følger ikke med).
 - Bemærk: MOSSLANDA er 12 cm dyb med rille og bærer ca. 5 kg (55 cm) / 7,5 kg (115 cm). Kun lette ting.
-- Mulig senere: 1 x EKENABBEN 70 x 34 x 86 mere på kommodevæggen, hvis opbevaringen bliver for lille.
+- Kommodevæggen har allerede tre EKENABBEN: to høje og en lav.
+
+## Sybordet (genbrugt egetræsskrivebord 186 x 62,5)
+- [ ] Spraymaling til metal, der kan bruges på allerede malet metal, til de skrå metalben (farve vælges sammen med vægfarven) - jem & fix
+- [ ] Affedtning og slibesvamp/fint slibepapir til benene før maling - jem & fix
+
+## Lamper (de to SINNERLIG flyttes ind over midterbordet)
+- [ ] 2 loftkroge + betondybler til de nye ophængspunkter - jem & fix
+- [ ] Bor til beton (hvis du ikke har)
+
+## Langbordet (væghængt, ca. 335 cm, 61 cm dybt, dobbelt 18 mm)
+- [ ] 2 hele krydsfinerplader 18 mm, 122 x 244 cm, skåret i strimler på 61 x 244 (+ 61 x 91 til forlængelse; samlingerne forskydes mellem lagene) - Bauhaus skærer til
+- [ ] Lægter ca. 45 x 45 mm, ca. 5 m (sengevæg + okkervæg + indhak)
+- [ ] Betonskruer eller slagdybler til lægterne (armeret beton), ca. 15-20 stk.
+- [ ] 1 justerbart bordben, fx IKEA OLOV, + filtdup
+- [ ] Trælim (samme flaske som til midterbordet) og skruer 4 x 30 mm til at samle de to lag
 
 ## Resten af rummet (afklares senere)
 - [ ] Maling i varm grågrøn (jem & fix, indendørsmaling) til okker- og sengevæggen: ca. 16 m², to lag, ca. 3-4 liter. Farven er ikke valgt.
-- [ ] Bord 120 x 60 til sypladsen.
-- [ ] Langbordets plade, 60 cm dyb (længde ikke afklaret).
 - [ ] Lav plantebænk foran det faste glasparti.
 - [ ] Forlængerledninger med jord til printer og symaskine - jem & fix (elartikler).

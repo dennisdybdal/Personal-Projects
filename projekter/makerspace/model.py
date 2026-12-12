@@ -161,15 +161,20 @@ def mosslanda_y(name, y0, length, z):
         bpy.ops.mesh.primitive_cylinder_add(radius=0.035, depth=0.1, location=(0.06, y0 + 0.1 + k * 0.18, z + 0.07))
         bpy.context.active_object.data.materials.append(M['jar'])
 # 1 Langbord 60 cm dybt langs sengevæggen med hulplader over (fra kl. 14:56)
-box('1 Langbord plade', 0.65, 3.33, 3.51, 4.11, 0.72, 0.75, M['wood'])
-for xx in (0.68, 1.99, 3.3):
-    box('1 Bordben', xx - 0.02, xx + 0.02, 3.55, 3.59, 0, 0.72, M['black'])
-for i, (a, b_) in enumerate([(0.75, 1.31), (1.36, 1.92), (1.97, 2.53)]):
+# Væghængt langbord fra okkervæggen til indhakket ved døren (ca. 335 cm), 61 cm dybt,
+# dobbelt krydsfiner 2 x 18 mm, lægter i tre vægge (beton), ét justerbart ben midt på forkanten.
+LB_Y0, LB_TOP = 4.11 - 0.61, 0.75
+box('1 Langbord plade (2 x 18 mm)', 0.0, 3.35, LB_Y0, 4.11, LB_TOP - 0.036, LB_TOP, M['pine'])
+box('1 Lægte sengevæg', 0.0, 3.35, 4.065, 4.11, LB_TOP - 0.036 - 0.045, LB_TOP - 0.036, M['wood'])
+box('1 Lægte okkervæg', 0.0, 0.045, LB_Y0, 4.065, LB_TOP - 0.036 - 0.045, LB_TOP - 0.036, M['wood'])
+box('1 Lægte indhak', 3.305, 3.35, LB_Y0, 4.065, LB_TOP - 0.036 - 0.045, LB_TOP - 0.036, M['wood'])
+box('1 Justerbart ben (fx OLOV)', 1.68, 1.72, LB_Y0 + 0.04, LB_Y0 + 0.08, 0, LB_TOP - 0.036, M['shelfw'])
+for i, (a, b_) in enumerate([(0.95, 1.51), (1.56, 2.12), (2.17, 2.73)]):
     box(f'1 Hulplade {i+1}', a, b_, 4.095, 4.11, 1.0, 1.56, M['peg'])
     for k in range(3):
         box(f'1 Kurv {i}-{k}', a + 0.08 + k * 0.17, a + 0.2 + k * 0.17, 4.01, 4.095, 1.15 + (k % 2) * 0.2, 1.25 + (k % 2) * 0.2, M['wood'])
-mosslanda_x('1 MOSSLANDA 115', 0.75, 1.15, 1.7)
-mosslanda_x('1 MOSSLANDA 55', 1.95, 0.55, 1.7)
+mosslanda_x('1 MOSSLANDA 115', 0.95, 1.15, 1.7)
+mosslanda_x('1 MOSSLANDA 55', 2.18, 0.55, 1.7)
 # 2 To skyggeplanter ved skovvinduet - gulvet holdes frit
 for i, (px, py, sz) in enumerate([(-0.08, 2.56, 0.2), (-0.08, 3.26, 0.22)]):
     bpy.ops.mesh.primitive_cylinder_add(radius=sz * 0.45, depth=sz * 0.8, location=(px, py, sz * 0.4))
@@ -200,6 +205,21 @@ for sy in (-1, 1):
     yf = CY + sy * 0.57
     box('3 SKÅDIS ende', CX - 0.28, CX + 0.28, yf - 0.005 if sy < 0 else yf, yf if sy < 0 else yf + 0.005, z0 + 0.0, z0 + 0.56, M['peg'])
 box('3 Ler', CX - 0.15, CX + 0.15, CY - 0.12, CY + 0.12, z0 + KH + SP + TP, z0 + KH + SP + TP + 0.1, M['clay'])
+# 2 x SINNERLIG pendel over midterbordet (flyttes fra nuværende kroge), bund ca. 65 cm over bordet
+M['bamboo'] = mat('Bambus', srgb('#D9A066'), 0.6)
+bpy.ops.mesh.primitive_cylinder_add(radius=0.05, depth=0.05, location=(2.0, 2.05, H - 0.025))
+bpy.context.active_object.data.materials.append(M['black'])
+for py in (1.35, 2.05):
+    bottom = 0.75 + 0.65
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.2, depth=0.22, location=(CX, py, bottom + 0.15))
+    bpy.context.active_object.data.materials.append(M['bamboo'])
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.14, depth=0.12, location=(CX, py, bottom + 0.06))
+    bpy.context.active_object.data.materials.append(M['bamboo'])
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.14, depth=0.08, location=(CX, py, bottom + 0.3))
+    bpy.context.active_object.data.materials.append(M['bamboo'])
+    box('Lampeledning', CX - 0.004, CX + 0.004, py - 0.004, py + 0.004, bottom + 0.34, H, M['black'])
+    bpy.ops.object.light_add(type='POINT', location=(CX, py, bottom + 0.15))
+    bpy.context.active_object.data.energy = 25; bpy.context.active_object.data.color = (1.0, 0.8, 0.55)
 # Kontorstol (2 stk.)
 def office_chair(name, x, y, facing):
     import math as _m
@@ -210,16 +230,19 @@ def office_chair(name, x, y, facing):
     box(name + ' stamme', x - 0.03, x + 0.03, y - 0.03, y + 0.03, 0.1, 0.45, M['grey'])
     box(name + ' fod', x - 0.3, x + 0.3, y - 0.3, y + 0.3, 0.05, 0.08, M['grey'])
 office_chair('Kontorstol 1', 1.25, 3.15, math.pi / 2)  # ved langbordet
-office_chair('Kontorstol 2', 0.9, 1.6, math.pi)  # ved sybordet
-# 4 3D-printer i hjørnet ved skovvinduet (stikkontakt 47 cm fra hjørnet)
-box('4 Printerbord', 0.0, 0.6, 3.51, 4.11, 0.72, 0.75, M['wood'])
-box('4 Printerbord ben', 0.02, 0.58, 3.52, 4.08, 0.0, 0.72, M['shelfw'])
-box('4 3D-printer', 0.1, 0.5, 3.6, 4.0, 0.75, 1.15, M['grey'])
+office_chair('Kontorstol 2', 0.95, 1.33, math.pi)  # ved sybordet
+# 4 3D-printer + AMS lite på langbordet i hjørnet ved okkervæggen (pladen hviler på to vægge her)
+box('4 3D-printer (A1)', 0.05, 0.47, 3.62, 4.06, LB_TOP, LB_TOP + 0.42, M['grey'])
+box('4 AMS lite', 0.52, 0.8, 3.75, 4.05, LB_TOP, LB_TOP + 0.3, M['grey'])
 # 5 Syplads på okkervæggen: bord 120 x 60 ved stikkontakten (150 fra skabet) + hyldesystem på væggen
-box('5 Sybord', 0.0, 0.6, 1.0, 2.2, 0.72, 0.75, M['wood'])
-for yy in (1.03, 2.17):
-    box('5 Ben', 0.52, 0.56, yy - 0.02, yy + 0.02, 0, 0.72, M['black'])
-box('5 Symaskine', 0.15, 0.4, 1.35, 1.8, 0.75, 1.05, M['door'])
+# Sybord: genbrugt skrivebord i massiv eg 186 x 62,5 på skrå metalbukke (omvendt V), sprøjtemales
+SY0, SY1 = 0.40, 2.26
+box('5 Sybord eg 186 x 62,5', 0.0, 0.625, SY0, SY1, 0.70, 0.73, M['wood'])
+for yy in (SY0 + 0.12, SY1 - 0.12):
+    for xx in (0.08, 0.54):
+        box('5 Bukkeben', xx - 0.015, xx + 0.015, yy - 0.015, yy + 0.015, 0.0, 0.70, M['black'])
+    box('5 Bukketop', 0.06, 0.56, yy - 0.015, yy + 0.015, 0.67, 0.70, M['black'])
+box('5 Symaskine', 0.15, 0.4, 1.1, 1.55, 0.73, 1.03, M['door'])
 # Over sybordet: BERGSHULT 120 cm (hvid, dybde antaget 20 cm) øverst + 2 x MOSSLANDA 115 cm
 box('5 BERGSHULT 120', 0, 0.2, 1.0, 2.2, 1.85, 1.87, M['white_shelf'])
 for yy in (1.15, 2.03):
@@ -244,11 +267,10 @@ shelf('6 Lav reol', 1.06, 0.85, 3)
 box('6 Hulplade over lav reol', 4.045, 4.06, 1.08, 1.74, 1.0, 1.56, M['peg'])
 for k in range(3):
     box(f'6 Kurv {k}', 3.96, 4.045, 1.16 + k * 0.17, 1.28 + k * 0.17, 1.15 + (k % 2) * 0.2, 1.25 + (k % 2) * 0.2, M['wood'])
-# RÅSKOG rullevogn
+shelf('6 Høj reol 2', 1.80, 1.53, 5)
+# RÅSKOG rullevogn ved sybordet (mellem skabshjørnet og sybordet)
 for z in (0.15, 0.42, 0.68):
-    box(f'6 RÅSKOG {z}', 4.06 - 0.36, 4.04, 1.81, 2.26, z, z + 0.1, M['yellow'])
-for xx in (3.72, 4.0):
-    box('6 RÅSKOG stang', xx, xx + 0.02, 2.0, 2.04, 0.05, 0.78, M['yellow'])
+    box(f'6 RÅSKOG {z}', 0.02, 0.38, 0.0, 0.36, z, z + 0.1, M['yellow'])
 
 # Spejlvend modellen, så den matcher rummet (okkervæg til venstre set fra døren)
 import bmesh
