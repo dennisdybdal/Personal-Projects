@@ -33,16 +33,29 @@ Genbruges: Kallax 3x3 (114 x 114 x 35) og de fire hjul (8 cm, tjek at to har bre
 - [ ] Stykke lærred, ca. 100 x 70 cm (valgfrit).
 
 ### Hulplader
-- [ ] 2 x IKEA SKÅDIS 56 x 56 cm - kun IKEA, en i hver ende af bordet.
-- [ ] SKÅDIS-kroge og små kurve efter behov.
+- SKÅDIS til bordenderne står samlet under IKEA nedenfor.
 
 ### Værktøj (tjek, hvad du har)
 - Sav med fin tand eller dyksav med skinne, tvinger, skruemaskine, vinkel, målebånd.
 
+## IKEA (samlet efter tegningerne, version 3)
+
+### SKÅDIS hulplader, 56 x 56 cm - i alt 6 stk.
+- [ ] 3 stk. over langbordet på sengevæggen
+- [ ] 1 stk. over den lave reol på kommodevæggen
+- [ ] 2 stk. i enderne af midterbordet (Kallax)
+- [ ] Skruer/beslag til vægmontering (sælges ikke med pladen - IKEA henviser til TRIXIG). Til Kallax-enderne: korte skruer i de massive kanter.
+- [ ] Tilbehør efter behov: kroge, små kurve, klare beholdere med låg (3-pak, godt til perler).
+
+### Små hylder med kant - MOSSLANDA billedhylde (12 cm dyb, rille/kant)
+- [ ] 3 x MOSSLANDA 115 cm over sybordet (bordet er 120 cm) - erstatter "hyldesystemet" i tegningen.
+- [ ] 1 x MOSSLANDA 115 cm + 1 x 55 cm over langbordet (erstatter hylden over hulpladerne).
+- [ ] Vægskruer og rawlplugs (følger ikke med).
+- Bemærk: max. ca. 5 kg på 55 cm og 7,5 kg på 115 cm. Fint til glas med knapper og perler, ikke til tunge kasser.
+
 ## Resten af rummet (afklares senere)
 - [ ] Maling i varm grågrøn (jem & fix, indendørsmaling) til okker- og sengevæggen: ca. 16 m², to lag, ca. 3-4 liter. Farven er ikke valgt.
-- [ ] Hulplader og hylde over langbordet.
-- [ ] Hyldesystem og bord 120 x 60 til sypladsen.
+- [ ] Bord 120 x 60 til sypladsen.
 - [ ] Langbordets plade, 60 cm dyb (længde ikke afklaret).
 - [ ] Lav plantebænk foran det faste glasparti.
 - [ ] Forlængerledninger med jord til printer og symaskine - jem & fix (elartikler).
