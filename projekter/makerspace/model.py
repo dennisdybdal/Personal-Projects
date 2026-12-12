@@ -1,3 +1,4 @@
+from pathlib import Path
 import bpy, math, sys
 from mathutils import Vector
 
@@ -52,19 +53,15 @@ def add_bump(m, scale=60.0, strength=0.15):
     nt.links.new(n.outputs["Fac"], bp.inputs["Height"]); nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
 
 def floor_mat():
-    m = bpy.data.materials.new("Gulv lys grålig eg"); m.use_nodes = True; nt = m.node_tree
-    b = nt.nodes["Principled BSDF"]; b.inputs["Roughness"].default_value = 0.45
+    # Lyst, gråligt egetræ: planker 20 cm brede, 1-1,6 m lange, med årer og knaster (tex/gulv-eg.png = 2,4 x 2,4 m)
+    m = bpy.data.materials.new("Gulv lys grålig eg"); m.use_nodes = True; nt = m.node_tree; L = nt.links.new
+    b = nt.nodes["Principled BSDF"]; b.inputs["Roughness"].default_value = 0.5
     tc = nt.nodes.new("ShaderNodeTexCoord")
-    br = nt.nodes.new("ShaderNodeTexBrick")
-    br.inputs["Color1"].default_value = (*srgb('#C4B7A2'), 1); br.inputs["Color2"].default_value = (*srgb('#B9AA93'), 1)
-    br.inputs["Mortar"].default_value = (*srgb('#8E8270'), 1); br.inputs["Scale"].default_value = 1.0
-    br.inputs["Mortar Size"].default_value = 0.002; br.inputs["Brick Width"].default_value = 1.2; br.inputs["Row Height"].default_value = 0.2
-    br.offset = 0.5
-    w = nt.nodes.new("ShaderNodeTexWave"); w.inputs["Scale"].default_value = 3.0; w.inputs["Distortion"].default_value = 6.0
-    mx = nt.nodes.new("ShaderNodeMix"); mx.data_type = 'RGBA'; mx.blend_type = 'MULTIPLY'; mx.inputs[0].default_value = 0.12
-    nt.links.new(tc.outputs["Object"], br.inputs["Vector"]); nt.links.new(tc.outputs["Object"], w.inputs["Vector"])
-    nt.links.new(br.outputs["Color"], mx.inputs[6]); nt.links.new(w.outputs["Color"], mx.inputs[7])
-    nt.links.new(mx.outputs[2], b.inputs["Base Color"])
+    mp = nt.nodes.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = (1/2.4, 1/2.4, 1.0)
+    im = nt.nodes.new("ShaderNodeTexImage")
+    im.image = bpy.data.images.load(str(Path(__file__).resolve().parent / 'tex' / 'gulv-eg.png'))
+    L(tc.outputs["Object"], mp.inputs["Vector"]); L(mp.outputs["Vector"], im.inputs["Vector"])
+    L(im.outputs["Color"], b.inputs["Base Color"])
     return m
 
 def box(name, x0, x1, y0, y1, z0, z1, m):

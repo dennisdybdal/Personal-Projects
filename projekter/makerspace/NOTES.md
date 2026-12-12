@@ -13,6 +13,7 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Glasvæg: skab 185 (lågerne 7 cm bag glaslinjen), pille 40 bred (22 frem på glassiden, 29 på skabssiden), glasparti 163 (altandør 101 + fast felt 62), hjørnekant 18 x 22.
 - Skabet bag skydelågerne: rummet er 60 dybt. Derinde står tre høje skabe, hver 50 bred udvendigt (ca. 47 indvendigt), 57 dyb og 195 høj - i alt ca. 150 af skabets 185.
   - Rammen er 2 cm i bund, top og sider. Indvendigt: ca. 46-47 bred, ca. 191 høj, dybde ca. 55 (57 minus bagbeklædning - mål efter). Fem løse hylder pr. skab, som kan flyttes frit. Lige fordelt (hylder à ca. 2 cm) giver det seks rum à ca. 30 cm. Kasserne vælges efter de indvendige mål, sammen med kasserne til EKENABBEN og Kallax.
+  - Fotos 12. december: to hvide skydelåger, så kun den ene halvdel af skabet er åben ad gangen. De tre "højskabe" er åbne reoler uden låger med seks rum hver. Over reolerne er der ca. 45 cm fri plads op til loftet - her står store kasser (fx en 80 L), godt til ting, der sjældent bruges. Mellemrummet på ca. 35 cm ved siden af reolerne bruges til lange ting (strygebræt, rullet papir, lærred). Der står allerede nogle hvide kasser i reolerne.
 - Dybde fra glas til sengevæg 411 (fra skabslåger ca. 418-420).
 - Okkervæg 420 (fra skabslåger). Sengevæg 339.
 - Kommodevæg 254 (fra hjørnekant til dørkarm).
