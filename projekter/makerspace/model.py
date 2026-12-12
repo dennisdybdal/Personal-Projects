@@ -164,7 +164,7 @@ dd.rotation_euler = d.rotation_euler
 bpy.ops.object.transform_apply(scale=True)
 dd.data.materials.append(M['door'])
 # Indhak 64 cm og sengevæg
-box('Indhak ved dør', 3.35, 3.45, 3.47, 4.21, 0, H, M['white'])
+box('Indhak ved dør coral', 3.35, 3.45, 3.47, 4.21, 0, H, M['coral'])  # samme coral som langbordsvæggen
 box('Sengevæg coral', -T, 3.45, 4.11, 4.21, 0, H, M['coral'])
 
 # Stikkontakter (målt 12/12)
@@ -244,6 +244,8 @@ box('3 Bordplade krydsfiner', CX - 0.45, CX + 0.45, CY - 0.67, CY + 0.67, z0 + K
 for sy in (-1, 1):
     yf = CY + sy * 0.57
     box('3 SKÅDIS ende', CX - 0.28, CX + 0.28, yf - 0.005 if sy < 0 else yf, yf if sy < 0 else yf + 0.005, z0 + 0.0, z0 + 0.56, M['peg'])
+# Gulvtæppe fra IKEA, 220 x 160, meget bleg lyserød (tæt på Peach Cooler 022), under midterbordet
+box('3 Gulvtæppe bleg lyserød', CX - 0.80, CX + 0.80, CY - 1.10, CY + 1.10, 0.0, 0.012, mat('Tæppe bleg lyserød', srgb('#F0DCCD'), 0.95))
 box('3 Ler', CX - 0.15, CX + 0.15, CY - 0.12, CY + 0.12, z0 + KH + SP + TP, z0 + KH + SP + TP + 0.1, M['clay'])
 # 2 x SINNERLIG pendel over midterbordet (flyttes fra nuværende kroge), bund ca. 65 cm over bordet
 M['bamboo'] = mat('Bambus', srgb('#D9A066'), 0.6)

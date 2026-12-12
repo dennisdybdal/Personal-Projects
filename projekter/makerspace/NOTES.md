@@ -52,6 +52,8 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 - **Mørk terracotta-streg** 3-4 cm, lodret, som overgang på okkervæggen.
 - **Hazy Skies OC-48** (lys, varm grågrøn-beige): resten af okkervæggen efter stregen.
 - **Brandon Beige 977** (dæmpet greige): Kallax-midterbordet, med krydsfinerplade ovenpå.
+- Det lille indhak ved døren (64 cm, for enden af langbordet) males også coral.
+- Gulvtæppe (har i forvejen, IKEA): 220 x 160, meget bleg lyserød - tæt på Benjamin Moore Peach Cooler 022 (LRV 77). Ligger under midterbordet og binder coral og de lyse farver sammen.
 - Hvidt: glasvæggen, kommodevæggen, loftet, reolerne.
 - Loftet - to varianter i modellen (BO_FARVE=nische eller trekant), ikke besluttet:
   - **Nische:** coral stopper 70 cm inde på okkervæggen (ved skovvinduets nære kant, med den mørke streg der) + et 70 cm coral-bånd på loftet langs langbordet. Roligere, en lukket farvezone om langbordet.
