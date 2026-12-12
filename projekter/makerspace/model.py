@@ -92,7 +92,8 @@ box('Over skovvindue', -TW, 0, 2.41, 3.41, TOP, H, M['sage'])
 box('Skovvindue glas', -0.21, -0.19, 2.45, 3.37, 0.04, TOP - 0.04, M['glass'])
 M['dark'] = mat('Mørk vinduesramme', srgb('#2B2D2F'), 0.4)
 for n, (a, b_, c, d) in {'karm v': (2.41, 2.47, 0, TOP), 'karm h': (3.35, 3.41, 0, TOP), 'karm top': (2.41, 3.41, TOP - 0.06, TOP), 'karm bund': (2.41, 3.41, 0, 0.06), 'tværpost': (2.41, 3.41, 1.0, 1.06)}.items():
-    box('Skovvindue ' + n, -0.23, -0.15, a, b_, c, d, M['dark'])
+    inset = 0.005 if n in ('karm top', 'karm bund', 'tværpost') else 0.0
+    box('Skovvindue ' + n, -0.23 + inset, -0.15 - inset, a, b_, c, d, M['dark'])
 box('Lysning gulv', -0.15, 0, 2.41, 3.41, -0.02, 0.0, M['white'])
 # Skab med skydedøre (7 cm bag glaslinjen)
 box('Skabslåger', 0, 1.85, -0.09, -0.07, 0, H, M['door'])
@@ -103,9 +104,9 @@ box('Pille', 1.85, 2.25, -0.2, 0.22, 0, H, M['white'])
 box('Glasparti', 2.25, 3.88, -0.02, 0.0, 0, TOP, M['glass'])
 for n, x in {'karm 1': 2.25, 'karm 2': 3.24, 'karm 3': 3.83}.items():
     box('Glas ' + n, x, x + 0.05, -0.07, 0.02, 0, TOP, M['frame'])
-box('Glas overkarm', 2.25, 3.88, -0.07, 0.02, TOP - 0.05, TOP, M['frame'])
-box('Glas tværpost overlys', 2.25, 3.88, -0.07, 0.02, TOP - 0.61, TOP - 0.56, M['frame'])
-box('Glas bundkarm', 2.25, 3.88, -0.07, 0.02, 0, 0.03, M['frame'])
+box('Glas overkarm', 2.25, 3.88, -0.065, 0.015, TOP - 0.05, TOP, M['frame'])
+box('Glas tværpost overlys', 2.25, 3.88, -0.065, 0.015, TOP - 0.61, TOP - 0.56, M['frame'])
+box('Glas bundkarm', 2.25, 3.88, -0.065, 0.015, 0, 0.03, M['frame'])
 box('Væg over glasparti', 2.25, 3.88, -0.1, 0.0, TOP, H, M['white'])
 box('Altandør greb', 3.17, 3.2, 0.02, 0.06, 0.95, 1.12, M['handle'])
 # Hjørnekant 18 x 22
@@ -153,7 +154,7 @@ for i, (a, b_) in enumerate([(0.75, 1.31), (1.36, 1.92), (1.97, 2.53)]):
         box(f'1 Kurv {i}-{k}', a + 0.08 + k * 0.17, a + 0.2 + k * 0.17, 4.01, 4.095, 1.15 + (k % 2) * 0.2, 1.25 + (k % 2) * 0.2, M['wood'])
 box('1 Hylde over hulplader', 0.75, 2.53, 3.86, 4.11, 1.75, 1.77, M['wood'])
 # 2 To skyggeplanter ved skovvinduet - gulvet holdes frit
-for i, (px, py, sz) in enumerate([(0.22, 2.2, 0.32), (0.22, 1.75, 0.28)]):
+for i, (px, py, sz) in enumerate([(-0.08, 2.56, 0.2), (-0.08, 3.26, 0.22)]):
     bpy.ops.mesh.primitive_cylinder_add(radius=sz * 0.45, depth=sz * 0.8, location=(px, py, sz * 0.4))
     bpy.context.active_object.data.materials.append(M['pot'])
     bpy.ops.mesh.primitive_ico_sphere_add(radius=sz * 0.9, subdivisions=2, location=(px, py, sz * 0.8 + sz * 0.8))
@@ -175,31 +176,43 @@ def office_chair(name, x, y, facing):
     box(name + ' stamme', x - 0.03, x + 0.03, y - 0.03, y + 0.03, 0.1, 0.45, M['grey'])
     box(name + ' fod', x - 0.3, x + 0.3, y - 0.3, y + 0.3, 0.05, 0.08, M['grey'])
 office_chair('Kontorstol 1', 1.25, 3.15, math.pi / 2)  # ved langbordet
-office_chair('Kontorstol 2', 2.2, 3.15, math.pi / 2)  # ved symaskinen
+office_chair('Kontorstol 2', 0.9, 1.6, math.pi)  # ved sybordet
 # 4 3D-printer i hjørnet ved skovvinduet (stikkontakt 47 cm fra hjørnet)
 box('4 Printerbord', 0.0, 0.6, 3.51, 4.11, 0.72, 0.75, M['wood'])
 box('4 Printerbord ben', 0.02, 0.58, 3.52, 4.08, 0.0, 0.72, M['shelfw'])
 box('4 3D-printer', 0.1, 0.5, 3.6, 4.0, 0.75, 1.15, M['grey'])
-# 5 Symaskine på langbordet (forlænger til stikkontakten 22 cm fra enden)
-box('5 Symaskine', 1.95, 2.4, 3.75, 4.0, 0.75, 1.05, M['door'])
-# 6 To stigereoler med klare kasser, med ben (ingen boring i gulv)
-def ladder(name, x0, y0, along_y=False):
-    def b(nm, a0, a1, c0, c1, z0, z1, m):
-        if along_y: box(nm, c0, c1, a0, a1, z0, z1, m)
-        else: box(nm, a0, a1, c0, c1, z0, z1, m)
-    d0, d1 = (y0, y0 + 0.38) if not along_y else (x0 - 0.38, x0)
-    a0 = x0 if not along_y else y0
-    b(name + ' stolpe v', a0, a0 + 0.04, d0, d0 + 0.04, 0, 1.6, M['pine'])
-    b(name + ' stolpe h', a0 + 0.56, a0 + 0.6, d0, d0 + 0.04, 0, 1.6, M['pine'])
-    for z in (0.1, 0.45, 0.8, 1.15, 1.5):
-        b(name + f' hylde {z}', a0, a0 + 0.6, d0, d1, z, z + 0.02, M['shelfw'])
-        if z < 1.4:
-            b(name + f' kasse {z}', a0 + 0.06, a0 + 0.54, d0 + 0.06, d1 - 0.04, z + 0.02, z + 0.25, M['box'])
-ladder('6 Reol A', 4.06, 0.9, along_y=True)    # kommodevæggen
-ladder('6 Reol B', 0.38, 0.45, along_y=True)   # okkervæggen ved skabet
-# Gul rullevogn ved arbejdsbordet
-for z in (0.15, 0.45, 0.75):
-    box(f'Rullevogn {z}', 0.05, 0.45, 1.15, 1.5, z, z + 0.12, M['yellow'])
+# 5 Syplads på okkervæggen: bord 120 x 60 ved stikkontakten (150 fra skabet) + hyldesystem på væggen
+box('5 Sybord', 0.0, 0.6, 1.0, 2.2, 0.72, 0.75, M['wood'])
+for yy in (1.03, 2.17):
+    box('5 Ben', 0.52, 0.56, yy - 0.02, yy + 0.02, 0, 0.72, M['black'])
+box('5 Symaskine', 0.15, 0.4, 1.35, 1.8, 0.75, 1.05, M['door'])
+for yy in (1.05, 2.13):
+    box('5 Hyldeskinne', 0, 0.02, yy, yy + 0.02, 1.05, 1.95, M['black'])
+for z in (1.15, 1.5, 1.85):
+    box(f'5 Væghylde {z}', 0, 0.25, 1.02, 2.18, z, z + 0.02, M['wood'])
+    for k in range(4):
+        box(f'5 Kasse {z}-{k}', 0.03, 0.22, 1.08 + k * 0.27, 1.3 + k * 0.27, z + 0.02, z + 0.16, M['box'])
+# 6 Reoler langs kommodevæggen (målt): høj 70x35x153, lav 70x35x85, RÅSKOG ca. 35x45x78.
+#   Tæt mod glasset, høj reol længst fra døren. Ben - der bores ikke i gulvet.
+def shelf(name, y0, height, levels):
+    x0, x1 = 4.06 - 0.35, 4.06
+    for yy in (y0, y0 + 0.66):
+        box(name + ' stolpe', x0, x1, yy, yy + 0.04, 0, height, M['pine'])
+    for k in range(levels):
+        z = 0.08 + k * (height - 0.12) / (levels - 1)
+        box(name + f' hylde {k}', x0, x1, y0, y0 + 0.7, z, z + 0.02, M['shelfw'])
+        if z < height - 0.2:
+            box(name + f' kasse {k}', x0 + 0.04, x1 - 0.04, y0 + 0.07, y0 + 0.63, z + 0.02, z + 0.24, M['box'])
+shelf('6 Høj reol', 0.32, 1.53, 5)
+shelf('6 Lav reol', 1.06, 0.85, 3)
+box('6 Hulplade over lav reol', 4.045, 4.06, 1.08, 1.74, 1.0, 1.56, M['peg'])
+for k in range(3):
+    box(f'6 Kurv {k}', 3.96, 4.045, 1.16 + k * 0.17, 1.28 + k * 0.17, 1.15 + (k % 2) * 0.2, 1.25 + (k % 2) * 0.2, M['wood'])
+# RÅSKOG rullevogn
+for z in (0.15, 0.42, 0.68):
+    box(f'6 RÅSKOG {z}', 4.06 - 0.36, 4.04, 1.81, 2.26, z, z + 0.1, M['yellow'])
+for xx in (3.72, 4.0):
+    box('6 RÅSKOG stang', xx, xx + 0.02, 2.0, 2.04, 0.05, 0.78, M['yellow'])
 
 # Spejlvend modellen, så den matcher rummet (okkervæg til venstre set fra døren)
 import bmesh

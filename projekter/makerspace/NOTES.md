@@ -20,20 +20,21 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Gulv: lyst gråligt egetræslaminat, brede planker med knaster. Gulvvarme, ingen radiator. Der må ikke bores i gulvet - reoler skal have ben.
 - Vægge: hvide med struktur.
 
-## Zoner (version 2, 12. december kl. 15)
-1. Langbord, 60 cm dybt, langs sengevæggen fra printerbordet til indhakket ved døren (ca. 268 cm i modellen), med hulplader og hylde over. Symaskinen står på bordet.
-2. To skyggeplanter ved skovvinduet. Gulvet foran vinduet holdes frit - ingen lænestol.
-3. Ler- og malebord 90 x 150 midt i rummet, drejet 90 grader (langsiden peger mod glasfacaden).
+## Zoner (version 3, 12. december kl. 15.30)
+1. Langbord, 60 cm dybt, langs sengevæggen fra printerbordet til indhakket ved døren (ca. 268 cm i modellen), med hulplader og hylde over. Til tegning og perler.
+2. To små skyggeplanter i lysningen ved skovvinduet. Gulvet foran vinduet holdes frit.
+3. Bord midt i rummet til ler og maling, drejet 90 grader. Skal være et IKEA-bord på hjul - model og mål mangler (modellen bruger 90 x 150 indtil videre).
 4. 3D-printer på sit eget lille bord i hjørnet ved skovvinduet, ved stikkontakten 47 cm fra hjørnet.
-5. Symaskine på langbordet. Stikkontakten 22 cm fra enden ved døren.
-6. To stigereoler med klare kasser og ben (en ved skabet på okkervæggen, en på kommodevæggen).
+5. Syplads på okkervæggen mellem skabet og skovvinduet: bord 120 x 60 ved stikkontakten (150 fra skabet) og et hyldesystem på væggen med klare kasser.
+6. Kommodevæggen, tæt mod glasset: høj reol 70 x 35 x 153 (længst fra døren), lav reol 70 x 35 x 85 med hulplade over, RÅSKOG-rullevogn (ca. 35 x 45 x 78). Ca. 60 cm fri før døren.
 7. Skabet med klare kasser.
 8. Lysplanter på en lav plantebænk foran det faste glasparti.
-- To kontorstole ved langbordet. Ingen taburetter.
+- To kontorstole: én ved langbordet og én ved sybordet. Ingen taburetter.
 
 ## Beslutninger
 - Kommoden og Kallax skal ud (Kallax passer ikke til stilen og fylder for meget). Stigereolerne og den gule rullevogn bliver.
 - Langbordet flyttet fra okkervæggen til sengevæggen. Pladen er 60 cm dyb.
+- Symaskinen får sin egen plads på okkervæggen (bord 120 x 60 + hyldesystem). Stigereolerne er erstattet af de målte reoler på kommodevæggen.
 - Vægfarven skal have lidt varme. Varm grågrøn på okker- og sengevæg er et forslag.
 
 ## Åbne spørgsmål
@@ -42,4 +43,5 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Vinduet: tjek lokalplan, grundejerforening og om væggen er bærende, før hullet laves. Mal og byg vinduesvæggen sidst.
 - Langbordets længde: hvor lang er pladen? Modellen bruger ca. 268 cm.
 - Printeren (Bambu A1) ryster sit bord. Derfor står den på sit eget bord og ikke på langbordet.
-- Lagerplads uden Kallax: skab, to stigereoler og hulplader. Er det nok?
+- Lagerplads uden Kallax: skab, to reoler, hyldesystem og hulplader. Er det nok?
+- Afstand fra sy-stolen til midterbordet er kun ca. 50 cm. Et mindre bord på hjul løser det.
