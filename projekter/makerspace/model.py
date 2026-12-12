@@ -28,6 +28,10 @@ def srgb(h):
 M = {
  'white': mat('Hvid væg', srgb('#F2F0EB')),
  'sage': mat('Varm grågrøn væg', srgb('#B7B49A')),
+ 'coral': mat('Coral væg (Rich Coral 028)', srgb('#C2715A')),
+ 'coral_dark': mat('Mørk terracotta kontraststreg', srgb('#8E4532')),
+ 'beige': mat('Hazy Skies OC-48 (væg)', srgb('#CCC9B9')),
+ 'brandon': mat('Brandon Beige 977 (Kallax)', srgb('#ADA592')),
  'socket': mat('Stikkontakt', srgb('#F4F4F2'), 0.3),
  'handle': mat('Gråt greb', srgb('#8C9096'), 0.35),
  'glass': mat('Glas', (0.9, 0.95, 1.0), glass=True),
@@ -74,7 +78,7 @@ def box(name, x0, x1, y0, y1, z0, z1, m):
     return o
 
 M['floor'] = floor_mat()
-add_bump(M['white']); add_bump(M['sage'])
+add_bump(M['white']); add_bump(M['sage']); add_bump(M['coral']); add_bump(M['beige'])
 
 H = 2.435; T = 0.1   # loft 243,5 (karm-overkant 214 + 29,5)
 TOP = 2.14          # overkant af glasparti og nyt vindue
@@ -83,9 +87,13 @@ box('Gulv', -0.4, 4.2, -0.2, 4.25, -0.02, 0, M['floor'])
 # Okkervæg (ydervæg) med nyt skovvindue 70 cm fra sengevæg-hjørnet.
 # Karmen sidder ca. 15 cm inde i væggen, så der er en lysning på 15 cm.
 TW = 0.35           # vægtykkelse ved skovvinduet (antaget)
-box('Okkervæg A', -TW, 0, -0.07, 2.41, 0, H, M['sage'])
-box('Okkervæg B', -TW, 0, 3.41, 4.11, 0, H, M['sage'])
-box('Over skovvindue', -TW, 0, 2.41, 3.41, TOP, H, M['sage'])
+# Farver (12. december): coral på hele sengevæggen og 170 cm ind på okkervæggen (til skovvinduets fjerne kant),
+# en 4 cm mørk terracotta-streg som overgang, derefter Hazy Skies resten af okkervæggen.
+STRIPE = 0.04
+box('Okkervæg A beige', -TW, 0, -0.07, 2.41 - STRIPE, 0, H, M['beige'])
+box('Okkervæg kontraststreg', -TW, 0, 2.41 - STRIPE, 2.41, 0, H, M['coral_dark'])
+box('Okkervæg B coral', -TW, 0, 3.41, 4.11, 0, H, M['coral'])
+box('Over skovvindue coral', -TW, 0, 2.41, 3.41, TOP, H, M['coral'])
 box('Skovvindue glas', -0.21, -0.19, 2.45, 3.37, 0.04, TOP - 0.04, M['glass'])
 M['dark'] = mat('Mørk vinduesramme', srgb('#2B2D2F'), 0.4)
 for n, (a, b_, c, d) in {'karm v': (2.41, 2.47, 0, TOP), 'karm h': (3.35, 3.41, 0, TOP), 'karm top': (2.41, 3.41, TOP - 0.06, TOP), 'karm bund': (2.41, 3.41, 0, 0.06), 'tværpost': (2.41, 3.41, 1.0, 1.06)}.items():
@@ -126,7 +134,7 @@ bpy.ops.object.transform_apply(scale=True)
 dd.data.materials.append(M['door'])
 # Indhak 64 cm og sengevæg
 box('Indhak ved dør', 3.35, 3.45, 3.47, 4.21, 0, H, M['white'])
-box('Sengevæg', -T, 3.45, 4.11, 4.21, 0, H, M['sage'])
+box('Sengevæg coral', -T, 3.45, 4.11, 4.21, 0, H, M['coral'])
 
 # Stikkontakter (målt 12/12)
 for n, x in {'seng 1': 0.47, 'seng 2': 3.35 - 0.22}.items():
@@ -193,7 +201,7 @@ for sx in (-1, 1):
         bpy.context.active_object.data.materials.append(M['black'])
         box('3 Hjulbeslag', CX + sx * 0.27 - 0.03, CX + sx * 0.27 + 0.03, CY + sy * 0.47 - 0.03, CY + sy * 0.47 + 0.03, 0.06, WH, M['grey'])
 box('3 Bundplade', CX - 0.30, CX + 0.30, CY - 0.52, CY + 0.52, WH, z0, M['pine'])
-box('3 Kallax-halvdele', CX - 0.35, CX + 0.35, CY - 0.57, CY + 0.57, z0, z0 + KH, M['shelfw'])
+box('3 Kallax-halvdele', CX - 0.35, CX + 0.35, CY - 0.57, CY + 0.57, z0, z0 + KH, M['brandon'])
 for side in (-1, 1):
     xf = CX + side * 0.35
     for k in range(3):
@@ -253,10 +261,10 @@ def rod(name, p0, p1, r, m):
 # Bukke som på foto 12. december: A-form set forfra (skrå ben ud mod enderne), tværstang lavt, mørkegrå
 for i, yy in enumerate((SY0 + 0.22, SY1 - 0.22)):
     for xx in (0.07, 0.555):
-        rod('5 Bukkeben', (xx, yy - 0.05, 0.70), (xx, yy - 0.22, 0.0), 0.013, M['black'])
-        rod('5 Bukkeben', (xx, yy + 0.05, 0.70), (xx, yy + 0.22, 0.0), 0.013, M['black'])
-        rod('5 Bukke tværstang', (xx, yy - 0.18, 0.15), (xx, yy + 0.18, 0.15), 0.01, M['black'])
-    box('5 Bukketop', 0.055, 0.57, yy - 0.06, yy + 0.06, 0.685, 0.70, M['black'])
+        rod('5 Bukkeben', (xx, yy - 0.05, 0.70), (xx, yy - 0.22, 0.0), 0.013, M['coral'])
+        rod('5 Bukkeben', (xx, yy + 0.05, 0.70), (xx, yy + 0.22, 0.0), 0.013, M['coral'])
+        rod('5 Bukke tværstang', (xx, yy - 0.18, 0.15), (xx, yy + 0.18, 0.15), 0.01, M['coral'])
+    box('5 Bukketop', 0.055, 0.57, yy - 0.06, yy + 0.06, 0.685, 0.70, M['coral'])
 box('5 Symaskine', 0.15, 0.4, 1.1, 1.55, 0.73, 1.03, M['door'])
 # Over sybordet: BERGSHULT 120 cm (hvid, dybde antaget 20 cm) øverst + 2 x MOSSLANDA 115 cm
 box('5 BERGSHULT 120', 0, 0.2, 1.0, 2.2, 1.85, 1.87, M['white_shelf'])

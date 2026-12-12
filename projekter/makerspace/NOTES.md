@@ -46,6 +46,16 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Symaskinen får sin egen plads på okkervæggen (bord 120 x 60 + hyldesystem). Stigereolerne er erstattet af de målte reoler på kommodevæggen.
 - Vægfarven skal have lidt varme. Varm grågrøn på okker- og sengevæg er et forslag.
 
+## Farver (forslag 12. december - prøvefelt før beslutning)
+Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, hvidt og planter:
+- **Rich Coral 028** (Bos "coral", LRV ca. 24 - mørk): hele sengevæggen bag langbordet + 170 cm ind på okkervæggen fra hjørnet (slutter ved skovvinduets fjerne kant). Accent: sybordets bukke.
+- **Mørk terracotta-streg** 3-4 cm, lodret, som overgang på okkervæggen.
+- **Hazy Skies OC-48** (lys, varm grågrøn-beige): resten af okkervæggen efter stregen.
+- **Brandon Beige 977** (dæmpet greige): Kallax-midterbordet, med krydsfinerplade ovenpå.
+- Hvidt: glasvæggen, kommodevæggen, loftet, reolerne.
+- Idé under overvejelse: dele af loftet i coral.
+- Malerbutikken i Ebeltoft kan blande tilsvarende nuancer, hvis de ikke fører Benjamin Moore.
+
 ## Åbne spørgsmål
 - Kallax (midterbordet) skal males. Farve vælges sammen med væggene, benene og gardinet.
 - Udstillingsvæg til Bos 3D-print (drager, inhalator, små figurer) - Bos ønske. Forslag: SKÅDIS med små hylder i feltet på okkervæggen, hvor skovvinduet skal skæres ud (der går 1/2-1 år), og den flyttes, når vinduet kommer. Placering ikke besluttet.
