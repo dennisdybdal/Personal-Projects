@@ -12,6 +12,7 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Glasfacade: hvid karm, grå greb. Overkant 214 over gulv. Fast overlys ca. 61 øverst over både dør og fast felt; dørpartiet under ca. 150.
 - Glasvæg: skab 185 (lågerne 7 cm bag glaslinjen), pille 40 bred (22 frem på glassiden, 29 på skabssiden), glasparti 163 (altandør 101 + fast felt 62), hjørnekant 18 x 22.
 - Skabet bag skydelågerne: rummet er 60 dybt. Derinde står tre høje skabe, hver 50 bred udvendigt (ca. 47 indvendigt), 57 dyb og 195 høj - i alt ca. 150 af skabets 185.
+  - Rammen er 2 cm i bund, top og sider. Indvendigt: ca. 46-47 bred, ca. 191 høj, dybde ca. 55 (57 minus bagbeklædning - mål efter). Fem løse hylder pr. skab, som kan flyttes frit. Lige fordelt (hylder à ca. 2 cm) giver det seks rum à ca. 30 cm. Kasserne vælges efter de indvendige mål, sammen med kasserne til EKENABBEN og Kallax.
 - Dybde fra glas til sengevæg 411 (fra skabslåger ca. 418-420).
 - Okkervæg 420 (fra skabslåger). Sengevæg 339.
 - Kommodevæg 254 (fra hjørnekant til dørkarm).
@@ -22,7 +23,7 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 - Vægge: hvide med struktur.
 
 ## Zoner (version 3, 12. december kl. 15.30)
-1. Langbord, væghængt fra okkervæggen til indhakket ved døren (ca. 335 cm), 61 cm dybt, dobbelt krydsfiner 2 x 18 mm på lægter i tre vægge (armeret beton) og ét justerbart ben midt på forkanten. 3D-printer og AMS lite står i hjørnet ved okkervæggen (ca. 80 cm). 3 SKÅDIS og MOSSLANDA 115 + 55 cm over. Til tegning og perler.
+1. Langbord, væghængt fra okkervæggen til indhakket ved døren (ca. 335 cm), 61 cm dybt, dobbelt krydsfiner 2 x 18 mm på lægter i tre vægge (armeret beton) og to justerbare ben på forkanten (ca. 110 og 220 cm fra okkervæggen), så pladen ikke giver sig, når der lænes på den. 3D-printer og AMS lite står i hjørnet ved okkervæggen (ca. 80 cm). 3 SKÅDIS og MOSSLANDA 115 + 55 cm over. Til tegning og perler.
 2. To små skyggeplanter i lysningen ved skovvinduet. Gulvet foran vinduet holdes frit.
 3. Midterbord på hjul til ler og maling: den gamle Kallax 3x3 (114 x 114 x 35) saves over i to halvdele, der stilles ryg mod ryg (114 x 70). Bundplade 18 mm 5 cm inde, de eksisterende hjul (8 cm), samleplade 70 x 114 og bordplade 134 x 90 i krydsfiner (10 cm overhæng). Overflade ca. 71-73 cm. De savede kanter vender op under bordpladen og forstærkes med lister. SKÅDIS 56 x 56 i hver ende. Rester af krydsfiner bliver til lerplader. Indkøb: se indkobsliste.md.
 4. 3D-printer + AMS lite på langbordet i hjørnet ved skovvinduet, ved stikkontakten 47 cm fra hjørnet. Hvis den ryster: tung flise + gummimåtte under.

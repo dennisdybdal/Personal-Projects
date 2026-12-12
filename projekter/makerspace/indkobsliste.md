@@ -72,7 +72,7 @@ Reolerne er IKEA EKENABBEN (asp/hvid, 70 x 34 x 154 og 70 x 34 x 86). Serien har
 - [ ] 2 hele krydsfinerplader 18 mm, 122 x 244 cm, skåret i strimler på 61 x 244 (+ 61 x 91 til forlængelse; samlingerne forskydes mellem lagene) - Bauhaus skærer til
 - [ ] Lægter ca. 45 x 45 mm, ca. 5 m (sengevæg + okkervæg + indhak)
 - [ ] Betonskruer eller slagdybler til lægterne (armeret beton), ca. 15-20 stk.
-- [ ] 1 justerbart bordben, fx IKEA OLOV, + filtdup
+- [ ] 2 justerbare bordben, fx IKEA OLOV, + filtdupper
 - [ ] Trælim (samme flaske som til midterbordet) og skruer 4 x 30 mm til at samle de to lag
 
 ## Resten af rummet (afklares senere)

@@ -162,13 +162,14 @@ def mosslanda_y(name, y0, length, z):
         bpy.context.active_object.data.materials.append(M['jar'])
 # 1 Langbord 60 cm dybt langs sengevæggen med hulplader over (fra kl. 14:56)
 # Væghængt langbord fra okkervæggen til indhakket ved døren (ca. 335 cm), 61 cm dybt,
-# dobbelt krydsfiner 2 x 18 mm, lægter i tre vægge (beton), ét justerbart ben midt på forkanten.
+# dobbelt krydsfiner 2 x 18 mm, lægter i tre vægge (beton), to justerbare ben på forkanten (ved 1/3 og 2/3).
 LB_Y0, LB_TOP = 4.11 - 0.61, 0.75
 box('1 Langbord plade (2 x 18 mm)', 0.0, 3.35, LB_Y0, 4.11, LB_TOP - 0.036, LB_TOP, M['pine'])
 box('1 Lægte sengevæg', 0.0, 3.35, 4.065, 4.11, LB_TOP - 0.036 - 0.045, LB_TOP - 0.036, M['wood'])
 box('1 Lægte okkervæg', 0.0, 0.045, LB_Y0, 4.065, LB_TOP - 0.036 - 0.045, LB_TOP - 0.036, M['wood'])
 box('1 Lægte indhak', 3.305, 3.35, LB_Y0, 4.065, LB_TOP - 0.036 - 0.045, LB_TOP - 0.036, M['wood'])
-box('1 Justerbart ben (fx OLOV)', 1.68, 1.72, LB_Y0 + 0.04, LB_Y0 + 0.08, 0, LB_TOP - 0.036, M['shelfw'])
+for i, lx in enumerate((1.10, 2.22)):
+    box(f'1 Justerbart ben {i+1} (fx OLOV)', lx, lx + 0.04, LB_Y0 + 0.04, LB_Y0 + 0.08, 0, LB_TOP - 0.036, M['shelfw'])
 for i, (a, b_) in enumerate([(0.95, 1.51), (1.56, 2.12), (2.17, 2.73)]):
     box(f'1 Hulplade {i+1}', a, b_, 4.095, 4.11, 1.0, 1.56, M['peg'])
     for k in range(3):
