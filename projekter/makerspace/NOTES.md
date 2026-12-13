@@ -76,7 +76,7 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 - **Bordplader i MDF 19 mm (besluttet 13. december):** langbordet i ét lag (1 plade, forkantliste under forkanten), midterbordets top + samleplade af 1 plade, bundpladen af resten fra langbordet. Kanterne males Fire Brick. Junkers vandbaseret mat møbellak: 3 lag på top, kanterne lukkes med fortyndet lak først, også undersiden. Voksdug over midterbordet ved ler, lerplader af krydsfinerrest (MDF tåler ikke vand gennem en ridse).
 
 ## Har allerede (fjernet fra indkøbslisten 13. december)
-Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim, forlængerledninger med jord, voksdug, lægter til væggene (korte stykker).
+Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim, forlængerledninger med jord, voksdug.
 
 ## Åbne spørgsmål
 - Kallax (midterbordet) skal males. Farve vælges sammen med væggene, benene og gardinet.
