@@ -81,6 +81,8 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 
 - **LED-lister (13. december):** IKEA KABBLEKA USB-lysskinne, kan dæmpes, 3 m (2 stk.: under hylderne ved sybordet + bag MOSSLANDA over langbordet, ned ad coral-væggen) i stedet for Paulmann. Driver følger ikke med - 2 x SMÅHAGEL i TRETAKT, så alt tænder samlet. Reolvæggen får Dennis egen bambus-hyggelampe (på strøm, via TRETAKT). Batterilys droppet - lys man skal huske at tænde, bliver ikke brugt. Købes nu, så de monteres sammen med hylderne.
 
+- **Kasser (13. december):** IKEA UPPSNOFSAD, sort, 35x25x14 cm/9 L, 15 kr. inkl. låg, i stedet for SAMLA. Sort giver visuel ro i de åbne reoler. 4 pr. EKENABBEN-rum, 2 pr. helt Kallax-rum, 1 pr. halvt. Mærkater med billeder, så Bo kan finde tingene. Egne kasser tælles først.
+
 ## Har allerede (fjernet fra indkøbslisten 13. december)
 Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim, forlængerledninger med jord, voksdug, vægmaling (Silvanol 5 Cappuccino Bombe, Early Evening og hvid).
 
