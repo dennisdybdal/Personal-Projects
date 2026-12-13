@@ -30,7 +30,7 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 2. To små skyggeplanter i lysningen ved skovvinduet. Gulvet foran vinduet holdes frit.
 3. Midterbord på hjul til ler og maling: den gamle Kallax 3x3 (114 x 114 x 35) saves over i to halvdele, der stilles ryg mod ryg (114 x 70). Bundplade 18 mm 5 cm inde, de eksisterende hjul (8 cm), samleplade 70 x 114 og bordplade 134 x 90 i krydsfiner (10 cm overhæng). Skruer: 4 x 30 Torx til alt (samleplade og top samles først = 36 mm). Klodser af krydsfinerrest limes under bundpladen ved hjulene, så hjulskruerne har 36 mm. Overflade ca. 71-73 cm. De savede kanter vender op under bordpladen og forstærkes med lister. Ingen SKÅDIS på enderne (droppet 12. december). Rester af krydsfiner bliver til lerplader. Indkøb: se indkobsliste.md.
 4. 3D-printer + AMS lite på langbordet i hjørnet ved skovvinduet, ved stikkontakten 47 cm fra hjørnet. Hvis den ryster: tung flise + gummimåtte under.
-5. Syplads på okkervæggen mellem skabet og skovvinduet: genbrugt skrivebord i massiv eg 186 x 62,5 på skrå metalbukke (omvendt V), som sprøjtemales i rummets farve. Ved stikkontakten (150 fra skabet). Kan saves kortere. Over bordet: BERGSHULT 120 cm (hvid) øverst og 2 x MOSSLANDA 115 cm (hvid) under.
+5. Syplads på okkervæggen mellem skabet og skovvinduet: genbrugt skrivebord i massiv eg 186 x 62,5 på skrå metalbukke (omvendt V), som males Fire Brick (Rust-Oleum Chalky Finish, besluttet 13. december). Ved stikkontakten (150 fra skabet). Kan saves kortere. Over bordet: BERGSHULT 120 cm (hvid) øverst og 2 x MOSSLANDA 115 cm (hvid) under.
 6. Kommodevæggen (IKEA EKENABBEN asp/hvid, som på foto 12/12): høj 70 x 35 x 153, lav 70 x 35 x 85 med hulplade over, høj 70 x 35 x 153. RÅSKOG-rullevognen står ved sybordet.
    - Indvendige mål i EKENABBEN: ca. 61,5 x 35 x højst 31,5 cm. 10 rum i alt. Kasser vælges senere (fx to pr. rum).
    - Indvendige mål i Kallax (midterbordet): ca. 34 x 34 cm. Efter savning: 6 rum i fuld højde og 6 rum i halv højde (øverst under bordpladen).
@@ -49,7 +49,7 @@ Bos værelse bliver kreaværksted for Dennis og Bo: symaskine og 3D-printer alti
 
 ## Farver (forslag 12. december - prøvefelt før beslutning)
 Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, hvidt og planter:
-- **Rich Coral 028** (Bos "coral", LRV ca. 24 - mørk): hele sengevæggen bag langbordet + 170 cm ind på okkervæggen fra hjørnet (slutter ved skovvinduets fjerne kant). Accent: sybordets bukke.
+- **Rich Coral 028** (Bos "coral", LRV ca. 24 - mørk): hele sengevæggen bag langbordet + 170 cm ind på okkervæggen fra hjørnet (slutter ved skovvinduets fjerne kant). (Sybordets bukke males Fire Brick, ikke coral - 13. december.)
 - **Mørk terracotta-streg** 3-4 cm, lodret, som overgang på okkervæggen.
 - **Hazy Skies OC-48** (lys, varm grågrøn-beige): resten af okkervæggen efter stregen.
 - **Brandon Beige 977** (dæmpet greige): Kallax-midterbordet, med krydsfinerplade ovenpå. Ingen SKÅDIS på enderne (droppet 12. december), så enderne males også.
