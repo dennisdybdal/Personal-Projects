@@ -75,8 +75,10 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 
 - **Bordplader i MDF 19 mm (besluttet 13. december):** langbordet i ét lag (1 plade) med samling midt på bordet (bordet er 337 cm - skæres 2 x 170 i Bauhaus og tilpasses derhjemme, så alt kan være i Teslaen), tværlægte under samlingen, forkantliste på højkant (også delt i midten), pladen skrues fast nedefra med vinkelbeslag og 4 x 16 mm skruer - ingen lim, så den kan tages af, midterbordets top + samleplade af 1 plade, bundpladen af de to rester fra langbordet (2 x 52 x 60, samlet med et overskudsstykke). Kanterne males Fire Brick. Junkers vandbaseret mat møbellak: 3 lag på top, kanterne lukkes med fortyndet lak først, også undersiden. Voksdug over midterbordet ved ler, lerplader af krydsfinerrest (MDF tåler ikke vand gennem en ridse).
 
+- **Vægmaling fra egne spande (besluttet 13. december, for at spare ca. 1.120 kr.):** coral-fladerne males med Silvanol 5 Cappuccino Bombe (PPG1061-5, glans 5, ca. 8-9 L tilbage), resten af okkervæggen med Silvanol 5 Early Evening (PPG1006-3, glans 5, ca. 12 L), og okkeren grundes først med hvid Silvanol 5 (Mountain Goat). Dennis har samme kombination i sin lejlighed og kan lide den. Rich Coral / Hazy Skies er nu kun referencefarver. Stregen: Fire Brick (eller den røde Flügger S2570-Y90R som prøve).
+
 ## Har allerede (fjernet fra indkøbslisten 13. december)
-Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim, forlængerledninger med jord, voksdug.
+Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim, forlængerledninger med jord, voksdug, vægmaling (Silvanol 5 Cappuccino Bombe, Early Evening og hvid).
 
 ## Åbne spørgsmål
 - Kallax (midterbordet) skal males. Farve vælges sammen med væggene, benene og gardinet.
