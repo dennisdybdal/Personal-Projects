@@ -77,6 +77,8 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 
 - **Vægmaling fra egne spande (besluttet 13. december, for at spare ca. 1.120 kr.):** coral-fladerne males med Silvanol 5 Cappuccino Bombe (PPG1061-5, glans 5, ca. 8-9 L tilbage), resten af okkervæggen med Silvanol 5 Early Evening (PPG1006-3, glans 5, ca. 12 L), og okkeren grundes først med hvid Silvanol 5 (Mountain Goat). Dennis har samme kombination i sin lejlighed og kan lide den. Rich Coral / Hazy Skies er nu kun referencefarver. Highlight-farve (13. december): mørk brun blandet i Nordsjö Original træmaling halvblank klar base, i samme tone som Cappuccino Bombe men mørkere - på midterbordets kanter og sybordets ben (Fire Brick var udsolgt). Stregen på væggen: den matte røde Flügger S2570-Y90R.
 
+- **Tre farver + træ (besluttet 13. december):** Cappuccino Bombe (coral-fladerne), Early Evening (resten af okkervæggen) og en brun highlight (mørkere udgave af Cappuccino Bombe) på Kallax, midterbordets kanter, langbordets forkant og sybordets ben. Bramwell (grøn) til Kallax er droppet. Ellers naturtræ.
+
 ## Har allerede (fjernet fra indkøbslisten 13. december)
 Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim, forlængerledninger med jord, voksdug, vægmaling (Silvanol 5 Cappuccino Bombe, Early Evening og hvid).
 

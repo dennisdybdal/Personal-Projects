@@ -28,10 +28,10 @@ def srgb(h):
 M = {
  'white': mat('Hvid væg', srgb('#F2F0EB')),
  'sage': mat('Varm grågrøn væg', srgb('#B7B49A')),
- 'coral': mat('Coral væg (Rich Coral 028)', srgb('#C2715A')),
- 'coral_dark': mat('Mørk terracotta kontraststreg', srgb('#8E4532')),
- 'beige': mat('Hazy Skies OC-48 (væg)', srgb('#CCC9B9')),
- 'brandon': mat('Brandon Beige 977 (Kallax)', srgb('#ADA592')),
+ 'coral': mat('Coral væg (Silvanol 5 Cappuccino Bombe PPG1061-5)', srgb('#B4897D')),
+ 'coral_dark': mat('Brun highlight kontraststreg', srgb('#71493E')),
+ 'beige': mat('Silvanol 5 Early Evening PPG1006-3 (væg)', srgb('#CAC7BF')),
+ 'brandon': mat('Brun highlight (Kallax, bukke, kanter)', srgb('#71493E'), 0.45),
  'socket': mat('Stikkontakt', srgb('#F4F4F2'), 0.3),
  'handle': mat('Gråt greb', srgb('#8C9096'), 0.35),
  'glass': mat('Glas', (0.9, 0.95, 1.0), glass=True),
@@ -119,7 +119,7 @@ def lysloft(m, col, strength):
     nt = m.node_tree; b = nt.nodes["Principled BSDF"]
     b.inputs["Emission Color"].default_value = (*col, 1); b.inputs["Emission Strength"].default_value = strength
 M['loft'] = mat('Loft hvid', srgb('#F1EEE8')); lysloft(M['loft'], srgb('#F1EEE8'), 0.55)
-M['coral_loft'] = mat('Loft coral', srgb('#C2715A')); lysloft(M['coral_loft'], srgb('#C2715A'), 0.45)
+M['coral_loft'] = mat('Loft coral', srgb('#B4897D')); lysloft(M['coral_loft'], srgb('#B4897D'), 0.45)
 loftfelt('Loft hvid', [(-0.4, -0.2), (-0.4, 4.25), (4.2, 4.25), (4.2, -0.2)], M['loft']).location.z = 0.012
 if VARIANT == 'trekant':
     loftfelt('Loft coral trekant', [(0, 2.41), (0, 4.11), (3.35, 4.11)], M['coral_loft'])
@@ -203,6 +203,7 @@ def mosslanda_y(name, y0, length, z):
 # dobbelt krydsfiner 2 x 18 mm, lægter i tre vægge (beton), to justerbare ben på forkanten (ved 1/3 og 2/3).
 LB_Y0, LB_TOP = 4.11 - 0.61, 0.75
 box('1 Langbord plade (2 x 18 mm)', 0.0, 3.35, LB_Y0, 4.11, LB_TOP - 0.036, LB_TOP, M['pine'])
+box('1 Langbord forkant brun', 0.0, 3.35, LB_Y0 - 0.003, LB_Y0, LB_TOP - 0.036, LB_TOP, M['brandon'])
 box('1 Lægte sengevæg', 0.0, 3.35, 4.065, 4.11, LB_TOP - 0.036 - 0.045, LB_TOP - 0.036, M['wood'])
 box('1 Lægte okkervæg', 0.0, 0.045, LB_Y0, 4.065, LB_TOP - 0.036 - 0.045, LB_TOP - 0.036, M['wood'])
 box('1 Lægte indhak', 3.305, 3.35, LB_Y0, 4.065, LB_TOP - 0.036 - 0.045, LB_TOP - 0.036, M['wood'])
@@ -243,6 +244,12 @@ for side in (-1, 1):
         box('3 Lavt rum', xf - side * 0.001 - 0.004, xf - side * 0.001 + 0.004, yc - 0.165, yc + 0.165, z0 + 0.41, z0 + 0.54, M['box'])
 box('3 Samleplade', CX - 0.35, CX + 0.35, CY - 0.57, CY + 0.57, z0 + KH, z0 + KH + SP, M['pine'])
 box('3 Bordplade krydsfiner', CX - 0.45, CX + 0.45, CY - 0.67, CY + 0.67, z0 + KH + SP, z0 + KH + SP + TP, M['pine'])
+# Kanter i brun highlight (13. december)
+_zt0, _zt1 = z0 + KH + SP, z0 + KH + SP + TP
+box('3 Kant brun forside', CX - 0.453, CX + 0.453, CY - 0.673, CY - 0.67, _zt0, _zt1, M['brandon'])
+box('3 Kant brun bagside', CX - 0.453, CX + 0.453, CY + 0.67, CY + 0.673, _zt0, _zt1, M['brandon'])
+box('3 Kant brun ende 1', CX - 0.453, CX - 0.45, CY - 0.67, CY + 0.67, _zt0, _zt1, M['brandon'])
+box('3 Kant brun ende 2', CX + 0.45, CX + 0.453, CY - 0.67, CY + 0.67, _zt0, _zt1, M['brandon'])
 # (SKÅDIS på bordets ender droppet 12. december - enderne males Brandon Beige som resten)
 # Gulvtæppe fra IKEA, 220 x 160, meget bleg lyserød (tæt på Peach Cooler 022), under midterbordet
 box('3 Gulvtæppe bleg lyserød', CX - 0.80, CX + 0.80, CY - 1.10, CY + 1.10, 0.0, 0.012, mat('Tæppe bleg lyserød', srgb('#F0DCCD'), 0.95))
@@ -294,10 +301,10 @@ def rod(name, p0, p1, r, m):
 # Bukke som på foto 12. december: A-form set forfra (skrå ben ud mod enderne), tværstang lavt, mørkegrå
 for i, yy in enumerate((SY0 + 0.22, SY1 - 0.22)):
     for xx in (0.07, 0.555):
-        rod('5 Bukkeben', (xx, yy - 0.05, 0.70), (xx, yy - 0.22, 0.0), 0.013, M['coral'])
-        rod('5 Bukkeben', (xx, yy + 0.05, 0.70), (xx, yy + 0.22, 0.0), 0.013, M['coral'])
-        rod('5 Bukke tværstang', (xx, yy - 0.18, 0.15), (xx, yy + 0.18, 0.15), 0.01, M['coral'])
-    box('5 Bukketop', 0.055, 0.57, yy - 0.06, yy + 0.06, 0.685, 0.70, M['coral'])
+        rod('5 Bukkeben', (xx, yy - 0.05, 0.70), (xx, yy - 0.22, 0.0), 0.013, M['brandon'])
+        rod('5 Bukkeben', (xx, yy + 0.05, 0.70), (xx, yy + 0.22, 0.0), 0.013, M['brandon'])
+        rod('5 Bukke tværstang', (xx, yy - 0.18, 0.15), (xx, yy + 0.18, 0.15), 0.01, M['brandon'])
+    box('5 Bukketop', 0.055, 0.57, yy - 0.06, yy + 0.06, 0.685, 0.70, M['brandon'])
 box('5 Symaskine', 0.15, 0.4, 1.1, 1.55, 0.73, 1.03, M['door'])
 # Over sybordet: BERGSHULT 120 cm (hvid, dybde antaget 20 cm) øverst + 2 x MOSSLANDA 115 cm
 box('5 BERGSHULT 120', 0, 0.2, 1.0, 2.2, 1.85, 1.87, M['white_shelf'])
