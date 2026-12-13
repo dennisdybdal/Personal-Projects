@@ -73,7 +73,7 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 ## Planter
 - IKEA SATSUMAS plantestativ (bambus/hvid, 78 cm) foran det faste glasparti i stedet for en selvbygget plantebænk. Bambus matcher SINNERLIG.
 
-- **Bordplader i MDF 19 mm (besluttet 13. december):** langbordet i ét lag (1 plade, forkantliste under forkanten), midterbordets top + samleplade af 1 plade, bundpladen af resten fra langbordet. Kanterne males Fire Brick. Junkers vandbaseret mat møbellak: 3 lag på top, kanterne lukkes med fortyndet lak først, også undersiden. Voksdug over midterbordet ved ler, lerplader af krydsfinerrest (MDF tåler ikke vand gennem en ridse).
+- **Bordplader i MDF 19 mm (besluttet 13. december):** langbordet i ét lag (1 plade) med samling midt på bordet (2 x 167,5 cm, så alt kan være i Teslaen), tværlægte under samlingen, forkantliste på højkant (også delt i midten), pladen skrues fast nedefra med vinkelbeslag og 4 x 16 mm skruer - ingen lim, så den kan tages af, midterbordets top + samleplade af 1 plade, bundpladen af de to rester fra langbordet (2 x 52 x 60, samlet med et overskudsstykke). Kanterne males Fire Brick. Junkers vandbaseret mat møbellak: 3 lag på top, kanterne lukkes med fortyndet lak først, også undersiden. Voksdug over midterbordet ved ler, lerplader af krydsfinerrest (MDF tåler ikke vand gennem en ridse).
 
 ## Har allerede (fjernet fra indkøbslisten 13. december)
 Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim, forlængerledninger med jord, voksdug.
