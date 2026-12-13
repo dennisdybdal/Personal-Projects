@@ -79,7 +79,7 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 
 - **Tre farver + træ (besluttet 13. december):** Cappuccino Bombe (coral-fladerne), Early Evening (resten af okkervæggen) og en brun highlight (mørkere udgave af Cappuccino Bombe) på Kallax, midterbordets kanter, langbordets forkant og sybordets ben. Bramwell (grøn) til Kallax er droppet. Ellers naturtræ.
 
-- **LED-lister (13. december):** IKEA KABBLEKA USB-lysskinne, kan dæmpes, 3 m (4 stk.) i stedet for Paulmann. Driver følger ikke med - 2 x SMÅHAGEL USB-stik med 3 udgange. Købes nu, så de monteres sammen med hylderne.
+- **LED-lister (13. december):** IKEA KABBLEKA USB-lysskinne, kan dæmpes, 3 m (2 stk.: under hylderne ved sybordet + bag MOSSLANDA over langbordet, ned ad coral-væggen) i stedet for Paulmann. Driver følger ikke med - 2 x SMÅHAGEL i TRETAKT, så alt tænder samlet. Reolvæggen får Dennis egen bambus-hyggelampe (på strøm, via TRETAKT). Batterilys droppet - lys man skal huske at tænde, bliver ikke brugt. Købes nu, så de monteres sammen med hylderne.
 
 ## Har allerede (fjernet fra indkøbslisten 13. december)
 Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim, forlængerledninger med jord, voksdug, vægmaling (Silvanol 5 Cappuccino Bombe, Early Evening og hvid).
