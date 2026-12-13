@@ -74,7 +74,7 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 - IKEA SATSUMAS plantestativ (bambus/hvid, 78 cm) foran det faste glasparti i stedet for en selvbygget plantebænk. Bambus matcher SINNERLIG.
 
 ## Har allerede (fjernet fra indkøbslisten 13. december)
-Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter.
+Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim.
 
 ## Åbne spørgsmål
 - Kallax (midterbordet) skal males. Farve vælges sammen med væggene, benene og gardinet.
