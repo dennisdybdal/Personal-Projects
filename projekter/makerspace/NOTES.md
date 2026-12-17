@@ -85,6 +85,8 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 
 - **Bordplader ændret 17. december:** gulvspånplade TG4 22 mm, 61,5 x 180 cm fra Jem & Fix (84,75 kr., 6 stk.) i stedet for MDF 19 mm, beklædt med 4 mm kork (rulle 10 m x 100 cm, 400 kr. - langbord og midterbord hver i ét stykke, resten til andet) og lakeret. Langbordet samles midt på med fer/not og lim. Forkantens fer/not saves af. Midterbord-top 134 x 90 = 1 hel bredde + 1 strimmel. Pladen er V20 (ikke fugtfast) - korken og lakken skal holde vand og ler ude.
 
+- **Indkøb flyttet fra Bauhaus til Jem & Fix Ebeltoft 17. december** (5 min. kørsel, billigste variant valgt). Skruer: 4 x 40 (to 22 mm plader) og 4 x 20 (vinkelbeslag). Brun highlight: LUXI Træ & Metal 40 0,75 L tonet i butikken efter låget fra Cappuccino Bombe. Kontaktlim: Stabile Universal 1 L. IKEA kræver stadig turen til Aarhus.
+
 ## Har allerede (fjernet fra indkøbslisten 13. december)
 Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim, forlængerledninger med jord, voksdug, vægmaling (Silvanol 5 Cappuccino Bombe, Early Evening og hvid).
 
