@@ -83,6 +83,8 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 
 - **Kasser (13. december):** IKEA UPPSNOFSAD, sort, 35x25x14 cm/9 L, 15 kr. inkl. låg, i stedet for SAMLA. Sort giver visuel ro i de åbne reoler. 4 pr. EKENABBEN-rum, 2 pr. helt Kallax-rum, 1 pr. halvt. Mærkater med billeder, så Bo kan finde tingene. Egne kasser tælles først.
 
+- **Bordplader ændret 17. december:** gulvspånplade TG4 22 mm, 61,5 x 180 cm fra Jem & Fix (84,75 kr., 6 stk.) i stedet for MDF 19 mm, beklædt med 4 mm kork fra rulle og lakeret. Langbordet samles midt på med fer/not og lim. Forkantens fer/not saves af. Midterbord-top 134 x 90 = 1 hel bredde + 1 strimmel. Pladen er V20 (ikke fugtfast) - korken og lakken skal holde vand og ler ude.
+
 ## Har allerede (fjernet fra indkøbslisten 13. december)
 Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim, forlængerledninger med jord, voksdug, vægmaling (Silvanol 5 Cappuccino Bombe, Early Evening og hvid).
 
