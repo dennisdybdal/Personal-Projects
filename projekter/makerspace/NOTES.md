@@ -87,6 +87,8 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 
 - **Indkøb flyttet fra Bauhaus til Jem & Fix Ebeltoft 17. december** (5 min. kørsel, billigste variant valgt). Skruer: 4 x 40 (to 22 mm plader) og 4 x 20 (vinkelbeslag). Brun highlight: LUXI Træ & Metal 40 0,75 L tonet i butikken efter låget fra Cappuccino Bombe. Kontaktlim: Stabile Universal 1 L. IKEA kræver stadig turen til Aarhus.
 
+- **Kasser blandes tilfældigt (17. december):** UPPSNOFSAD (sort plast, 26 stk.) og VATTENTRÅG (brun pap, 32 x 23 x 10, 34 stk.) blandes frit i EKENABBEN og midterbordet - intet mønster. Regler: aldrig to brede VATTENTRÅG-fronter ved siden af hinanden i EKENABBEN (64 > 61,5); en stak er 2 UPPSNOFSAD, 3 VATTENTRÅG eller 1 af hver med UPPSNOFSAD nederst. Pap kun til tørre ting. Ca. 2 af EKENABBENs 10 rum holdes fri til planter og lamper. KUGGIS droppet - egne kasser i højskabene bag skydelågen.
+
 ## Har allerede (fjernet fra indkøbslisten 13. december)
 Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim, forlængerledninger med jord, voksdug, vægmaling (Silvanol 5 Cappuccino Bombe, Early Evening og hvid).
 
