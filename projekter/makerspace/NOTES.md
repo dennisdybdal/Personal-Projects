@@ -89,6 +89,8 @@ Tre farver fra Benjamin Moores egen kombination til Rich Coral, plus lyst træ, 
 
 - **Kasser blandes tilfældigt (17. december):** UPPSNOFSAD (sort plast, 26 stk.) og VATTENTRÅG (brun pap, 32 x 23 x 10, 34 stk.) blandes frit i EKENABBEN og midterbordet - intet mønster. Regler: aldrig to brede VATTENTRÅG-fronter ved siden af hinanden i EKENABBEN (64 > 61,5); en stak er 2 UPPSNOFSAD, 3 VATTENTRÅG eller 1 af hver med UPPSNOFSAD nederst. Pap kun til tørre ting. Ca. 2 af EKENABBENs 10 rum holdes fri til planter og lamper. KUGGIS droppet - egne kasser i højskabene bag skydelågen.
 
+- **Farver ændret 20. december:** brun highlight droppet. Kallax males ikke: gavle og bund i rummene beklædes med kork, fronterne forbliver hvide. Sort i stedet for brun (sybordets ben er sorte, sort bordben til langbordet, sort Træ & Metal 40 til forkantlister). Langbordet bæres af en lægte 38 x 57 på højkant under forkanten (2 x ca. 168 cm) og ét sort bordben midt under pladesamlingen - OLOV udgår.
+
 ## Har allerede (fjernet fra indkøbslisten 13. december)
 Slibesvamp korn 120-180, affedtning/grundrens, fyrrelister til Kallax-kanterne, slibepapir korn 120 og 180, hårdvoksolie eller lak, lærred ca. 100 x 70 cm, affedtning + slibesvamp til sybordets ben, loftkroge + betondybler, betonbor, prøvebøtter, pensel, trælim, forlængerledninger med jord, voksdug, vægmaling (Silvanol 5 Cappuccino Bombe, Early Evening og hvid).
 
